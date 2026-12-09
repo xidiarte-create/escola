@@ -1,7 +1,2 @@
-# Aula Digital · Matemàtiques
-
-Puja index.html i logo.png a l’arrel del repositori GitHub. Activa Settings → Pages → Deploy from a branch → main → / (root).
-
-Obre index.html per fer proves locals. Imprimir / PDF obre el diàleg d’impressió del navegador. Tria A4, escala 100%, sense capçaleres ni peus del navegador.
-
-No requereix API, servidor ni base de dades. Els ajustos per curs són orientatius, no una classificació curricular oficial.
+# Aula Digital · Escola Rosa Sensat
+Puja tots els fitxers a l'arrel del repositori xidiarte-create/escola. GitHub Pages ha de servir la branca main, arrel. Matemàtiques funciona localment. Llengua catalana utilitza el Worker https://aula-digital-ia.xidiarte.workers.dev/ amb el secret AULA_ACCESS_TOKEN introduït pel docent (no es desa en emmagatzematge persistent). No hi ha cap clau API al repositori. No activis facturació si vols limitar-te al pla gratuït. La contrasenya compartida no és un control de quota individual. Revisa els textos abans d'utilitzar-los. No hi introdueixis dades personals. El catàleg curricular i l'exportació SA Word no formen part d'aquesta versió. En imprimir, desactiva capçaleres i peus de pàgina del navegador.
