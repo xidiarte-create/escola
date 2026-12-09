@@ -1,2 +1,8 @@
 # Aula Digital · Escola Rosa Sensat
 Puja tots els fitxers a l'arrel del repositori xidiarte-create/escola. GitHub Pages ha de servir la branca main, arrel. Matemàtiques funciona localment. Llengua catalana utilitza el Worker https://aula-digital-ia.xidiarte.workers.dev/ amb el secret AULA_ACCESS_TOKEN introduït pel docent (no es desa en emmagatzematge persistent). No hi ha cap clau API al repositori. No activis facturació si vols limitar-te al pla gratuït. La contrasenya compartida no és un control de quota individual. Revisa els textos abans d'utilitzar-los. No hi introdueixis dades personals. El catàleg curricular i l'exportació SA Word no formen part d'aquesta versió. En imprimir, desactiva capçaleres i peus de pàgina del navegador.
+
+## Activitats de llengua
+Després de generar la lectura, selecciona els tipus i la quantitat d’activitats (màxim 15) i prem Generar activitats amb Gemini. Es conserva el text original. El solucionari es controla amb la casella Incloure solucionari. El menú d’impressió permet separar lectura, activitats i respostes. No cal modificar Cloudflare. Revisa les activitats i solucions abans d’imprimir.
+
+## Ampliació
+Després de generar activitats, selecciona les categories i quantitats noves i prem Generar més activitats d’ampliació. Es conserva el dossier i es numeren les activitats consecutivament. Cada bloc té solucionari propi i es pot imprimir amb el selector Només activitats d’ampliació. Màxim 15 per petició i 60 en total, subjecte al límit de context del Worker. Es comproven enunciats duplicats exactes normalitzats; cal revisar repeticions de significat. Cada ampliació consumeix quota.
