@@ -12,3 +12,9 @@ Prova local: generació amb respostes simulades i descàrrega d'un Word de 11 ta
 - Normalització de respostes parcials de la SA, referents no vàlids descartats, objectius orientatius de suport, recuperació d’activitats i ajust de minuts.
 - Els avisos de revisió apareixen a la vista i al Word. Els errors de connexió o quota continuen indicant-se.
 - Proves simulades de resposta completa i incompleta, exportació DOCX amb onze taules. Cal provar l’API real.
+
+## Versió 5.2
+- Sessions de 45 minuts i total ajustat a múltiples de 45.
+- Marc fix dels sis vectors i aplicació contextualitzada; propostes complementàries identificades. Font: infografia del Departament i article 3 del Decret 175/2022.
+- Avisos de revisió destacats a la vista i al Word (16 punts, negreta i vermell fosc).
+- Revisió docent necessària; la pertinència semàntica de les respostes de la IA no es pot garantir automàticament.
