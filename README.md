@@ -33,3 +33,12 @@ Pràctica en línia de lectures i activitats: botons als passos 1, 2 i 3. Correg
 
 ## Versió 6.4 — Enllaços compartibles
 La pràctica interactiva obre `practica.html` amb la fitxa comprimida al fragment de la URL. Copia l'enllaç amb el botó de la pàgina i enganxa'l a Classroom. Funciona sense contrasenya ni servidor addicional; no inclou respostes personals. Les claus de correcció són accessibles en l'enllaç: només per a pràctica, no exàmens. Els enllaços molt llargs poden superar els límits de Classroom; divideix la fitxa en blocs. Els resultats es calculen localment i es poden descarregar, però no s'envien automàticament al docent. Cal un navegador modern amb suport de descompressió gzip.
+
+## Versió 6.5
+Les operacions de la pràctica compartida es mostren en vertical, amb xifres alineades i ratlla de càlcul; les divisions utilitzen la caixa tradicional. Es conserva la correcció, el percentatge i els enllaços existents.
+
+## Versió 6.6
+L’entrada llengua.html i l’entrada antiga llengua-menu.html mostren totes dues el menú. El generador original s’ha traslladat a llengua-generador.html. Pujar tots els fitxers, inclòs el nou generador.
+
+## Versió 6.7
+Menú de Matemàtiques: `matematiques.html` dona accés a `matematiques-calcul.html` i `matematiques-sa.html`. El nou catàleg `curriculum-matematiques.json` conté 171 sabers, 60 criteris i 8 competències matemàtiques del PDF aportat (Decret 175/2022), més els referents transversals de la base anterior. Les vinculacions són propostes pedagògiques revisables, no equivalències oficials. Sessions de 45 minuts, exportació DOCX amb plantilla existent, dossiers d’activitats (1–60), solucionari, teoria per saber i pràctica compartible. Cap canvi al Worker ni Classroom. Les peticions extenses poden superar el límit de 15.000 caràcters: divideix la selecció si cal.

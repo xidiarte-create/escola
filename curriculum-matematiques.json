@@ -1,0 +1,1994 @@
+{
+  "competencies": {
+    "CC1": {
+      "area": "Competència ciutadana",
+      "text": "Identificar els fets històrics i socials més rellevants relatius a la seva pròpia identitat i cultura, reflexionar sobre les normes de convivència i aplicar-les de manera constructiva, dialogant i inclusiva en qualsevol context."
+    },
+    "CC2": {
+      "area": "Competència ciutadana",
+      "text": "Participar en activitats comunitàries, en la presa de decisions i la resolució dels conflictes de forma dialogada i respectuosa amb els procediments democràtics en el marc de la Unió Europea, de l’ordenament jurídic de l’Estat espanyol i Catalunya, dels drets humans i de l’infant, i del valor de la diversitat i l’assoliment de la igualtat de gènere, la cohesió social i els objectius de desenvolupament sostenible."
+    },
+    "CC3": {
+      "area": "Competència ciutadana",
+      "text": "Reflexionar i dialogar sobre valors i problemes ètics d’actualitat, comprenent la necessitat de respectar diferents cultures i creences, cuidar l’entorn, rebutjar prejudicis i estereotips, i oposar-se a qualsevol forma de discriminació i violència —incloent-hi la violència masclista, LGTBI-fòbica, racista o capacitista— o fonamentalisme ideològic."
+    },
+    "CC4": {
+      "area": "Competència ciutadana",
+      "text": "Identificar les relacions sistèmiques entre les accions humanes i l’entorn i iniciar-se en l’adopció d’hàbits de vida sostenibles, per contribuir a la conservació de la biodiversitat des d’una perspectiva tant local com global."
+    },
+    "CD1": {
+      "area": "Competència digital",
+      "text": "Fer cerques guiades a Internet i usar estratègies senzilles per al tractament digital de la informació (paraules clau, selecció d’informació rellevant, organització de dades, etc.) amb una actitud crítica sobre els continguts que s’obtenen."
+    },
+    "CD2": {
+      "area": "Competència digital",
+      "text": "Crear, integrar i reelaborar continguts digitals en diferents formats (text, taula, imatge, àudio, vídeo, programa informàtic, etc.) mitjançant l’ús de diferents eines digitals per expressar idees, sentiments i coneixements, respectant la propietat intel·lectual i els drets d’autor dels continguts que es reutilitzen."
+    },
+    "CD3": {
+      "area": "Competència digital",
+      "text": "Participar en activitats o projectes escolars mitjançant l’ús d’eines o plataformes virtuals que permetin construir nou coneixement, comunicar-se, treballar col·laborativament, compartir dades i continguts en entorns digitals restringits i supervisats de manera segura i amb una actitud oberta i responsable davant el seu ús"
+    },
+    "CD4": {
+      "area": "Competència digital",
+      "text": "Conèixer els riscos i adoptar, amb l’orientació del o de la docent, mesures preventives en l’ús de les tecnologies digitals per protegir els dispositius, les dades personals, la salut i el medi ambient, i iniciar-se en l’adopció d’hàbits d’ús crític, segur, saludable i sostenible d’aquestes tecnologies."
+    },
+    "CD5": {
+      "area": "Competència digital",
+      "text": "Iniciar-se en el desenvolupament de solucions digitals senzilles i sostenibles (reutilització de materials tecnològics, programació informàtica per blocs, robòtica educativa, etc.) per resoldre problemes concrets o reptes proposats de manera creativa i sol·licitar ajuda en cas necessari."
+    },
+    "CE1": {
+      "area": "Competència emprenedora",
+      "text": "Reconèixer necessitats i reptes a afrontar i elaborar idees originals utilitzant destreses creatives i prenent consciència de les conseqüències i efectes que les idees puguin provocar en l’entorn per proposar solucions valuoses que responguin a les necessitats detectades."
+    },
+    "CE2": {
+      "area": "Competència emprenedora",
+      "text": "Identificar fortaleses i debilitats pròpies mitjançant estratègies d’autoconeixement i iniciar-se en el coneixement d’elements econòmics i financers bàsics aplicant-los a situacions i problemes de la vida quotidiana per detectar aquells recursos que puguin posar idees originals i valuoses en acció."
+    },
+    "CE3": {
+      "area": "Competència emprenedora",
+      "text": "Crear idees i solucions originals, planificar tasques i cooperar amb altres i en equip, valorant el procés realitzat i el resultat obtingut, per dur a terme una iniciativa emprenedora, considerant l’experiència com una oportunitat per aprendre."
+    },
+    "CPSAA1": {
+      "area": "Competència personal, social i d’aprendre a aprendre",
+      "text": "Conèixer les pròpies emocions, idees i comportaments personals i emprar estratègies per gestionarlos en situacions de tensió o conflicte, adaptant-se als canvis i harmonitzant-los per assolir els seus objectius."
+    },
+    "CPSAA2": {
+      "area": "Competència personal, social i d’aprendre a aprendre",
+      "text": "Conèixer els riscos més rellevants per a la salut i començar a adoptar hàbits saludables per al seu benestar físic i mental."
+    },
+    "CPSAA3": {
+      "area": "Competència personal, social i d’aprendre a aprendre",
+      "text": "Reconèixer i respectar les emocions i experiències dels altres, participar activament en el treball en grup, assumir les responsabilitats individuals assignades i utilitzar estratègies cooperatives dirigides a la consecució d’objectius compartits."
+    },
+    "CPSAA4": {
+      "area": "Competència personal, social i d’aprendre a aprendre",
+      "text": "Reconèixer el valor de l’esforç i la dedicació personal per a la millora de l’aprenentatge i adoptar posicions crítiques quan es produeixen processos de reflexió guiats."
+    },
+    "CPSAA5": {
+      "area": "Competència personal, social i d’aprendre a aprendre",
+      "text": "Planificar objectius a curt termini, utilitzar estratègies d’aprenentatge autoregulat i participar en processos d’autoavaluació i coavaluació, reconeixent les limitacions i sabent buscar ajuda en el procés de construcció de coneixement."
+    },
+    "MAT1": {
+      "area": "Matemàtiques",
+      "text": "Traduir problemes i interpretar situacions quotidianes fent-ne una representació matemàtica personal a través de conceptes, eines i estratègies per analitzar-ne els elements més rellevants.",
+      "pagina": 4
+    },
+    "MAT2": {
+      "area": "Matemàtiques",
+      "text": "Resoldre problemes, aplicant diferents tècniques, estratègies i formes de raonament, per explorar i compartir diferents maneres de procedir, obtenir solucions i assegurar la seva validesa des d’un punt de vista formal i en relació amb el context plantejat i generar noves preguntes i reptes.",
+      "pagina": 5
+    },
+    "MAT3": {
+      "area": "Matemàtiques",
+      "text": "Explorar, formular i comprovar conjectures senzilles, reconeixent el valor del raonament espacial, raonament lògic i incorporar-hi l’argumentació per integrar i generar nou coneixement matemàtic.",
+      "pagina": 6
+    },
+    "MAT4": {
+      "area": "Matemàtiques",
+      "text": "Utilitzar el pensament computacional, descompondre en parts més petites, reconeixent patrons i dissenyant algorismes per solucionar problemes i situacions de la vida quotidiana.",
+      "pagina": 7
+    },
+    "MAT5": {
+      "area": "Matemàtiques",
+      "text": "Utilitzar connexions entre diferents idees matemàtiques, així com identificar les matemàtiques implicades en altres àrees o amb la vida quotidiana, interrelacionant conceptes i procediments per interpretar situacions i contextos diversos.",
+      "pagina": 8
+    },
+    "MAT6": {
+      "area": "Matemàtiques",
+      "text": "Comunicar i representar, de forma individual i col·lectiva, conceptes, procediments i resultats matemàtics utilitzant el llenguatge oral, escrit, gràfic, multimodal, en diferents formats i amb la terminologia matemàtica adequada, per donar significat i permanència a les idees matemàtiques.",
+      "pagina": 9
+    },
+    "MAT7": {
+      "area": "Matemàtiques",
+      "text": "Desenvolupar destreses personals que ajudin a identificar i gestionar emocions, aprenent de l’error i afrontant les situacions d’incertesa com una oportunitat, per perseverar i gaudir del procés d’aprendre matemàtiques.",
+      "pagina": 10
+    },
+    "MAT8": {
+      "area": "Matemàtiques",
+      "text": "Desenvolupar destreses socials participant activament en els equips de treball i reconeixent la diversitat i el valor de les aportacions dels altres, per compartir i construir coneixement matemàtic de manera col·lectiva.",
+      "pagina": 11
+    }
+  },
+  "cicles": [
+    {
+      "criteris": {
+        "CC-1.1": {
+          "comp": "CC1",
+          "text": "Registrar canvis importants que s’han produït en l’àmbit personal, familiar, a l’escola o al barri que han influït en la construcció de la pròpia identitat."
+        },
+        "CC-1.2": {
+          "comp": "CC1",
+          "text": "Identificar la diversitat cultural present a l’aula i al centre educatiu, reconeixent i respectant les diferents expressions culturals."
+        },
+        "CC-1.3": {
+          "comp": "CC1",
+          "text": "Identificar les necessitats, desitjos, sentiments i valors propis i de les altres persones, així com algunes de les habilitats socials necessàries per a la convivència a l’aula."
+        },
+        "CC-2.1": {
+          "comp": "CC2",
+          "text": "Participar en la presa de decisions col·lectives, tenint en compte les aportacions d’altres membres del grup"
+        },
+        "CC-2.2": {
+          "comp": "CC2",
+          "text": "Participar en la comunitat escolar (grup classe, cicle…) i en l’entorn social, de manera assertiva i constructiva, utilitzant un llenguatge inclusiu i no violent."
+        },
+        "CC-3.1": {
+          "comp": "CC3",
+          "text": "Identificar situacions o comportaments d’equitat, d’igualtat de gènere i de conductes no sexistes reconeixent referents diversos, en l’entorn pròxim."
+        },
+        "CC-3.3": {
+          "comp": "CC3",
+          "text": "Respectar i tenir cura de les persones de l’entorn proper, valorant-ne la diversitat i riquesa, i demostrant empatia i consideració cap a les diferents capacitats, experiències i perspectives."
+        },
+        "CC-4.1": {
+          "comp": "CC4",
+          "text": "Analitzar la intervenció humana en els elements de l’entorn proper, identificant connexions directes entre els diferents elements del medi natural, social i cultural."
+        },
+        "CC-4.2": {
+          "comp": "CC4",
+          "text": "Mostrar comportaments i actituds de vida sostenible, conseqüents amb el respecte, la cura i la protecció de les persones i el patrimoni natural i cultural, i reconeixent aquest patrimoni com un bé comú."
+        },
+        "CD-1.1": {
+          "comp": "CD1",
+          "text": "Trobar, de manera guiada, dades, informació i continguts a través d’una cerca en entorns digitals, que doni resposta a la necessitat inicial."
+        },
+        "CD-2.1": {
+          "comp": "CD2",
+          "text": "Crear i editar documents i presentacions pròpies utilitzant les eines de format (processador de textos i aplicacions) en activitats dirigides pel o per la docent."
+        },
+        "CD-2.2": {
+          "comp": "CD2",
+          "text": "Crear vídeos, imatges i àudios (sense edició) i programes informàtics senzills, en activitats basades en un context real i proper dirigides pel o per la docent."
+        },
+        "CD-3.1": {
+          "comp": "CD3",
+          "text": "Reconèixer diferents maneres de comunicació digital en situacions quotidianes."
+        },
+        "CD-3.2": {
+          "comp": "CD3",
+          "text": "Reconèixer diferents maneres de col·laboració digital en situacions quotidianes."
+        },
+        "CD-4.1": {
+          "comp": "CD4",
+          "text": "Adoptar mesures de seguretat dels comptes i dels dispositius en entorns personals i educatius generant contrasenyes simples i tancant les sessions."
+        },
+        "CD-4.4": {
+          "comp": "CD4",
+          "text": "Prendre consciència de la necessitat de mantenir una postura saludable en l’ús de la tecnologia."
+        },
+        "CD-4.6": {
+          "comp": "CD4",
+          "text": "Aplicar, de manera guiada, accions concretes dins de l’aula per preservar la sostenibilitat dels recursos digitals (apagar l’ordinador i les pantalles quan no s’utilitzen, regular la lluminositat de la pantalla, etc.)."
+        },
+        "CD-5.1": {
+          "comp": "CD5",
+          "text": "Programar, amb l’orientació del o de la docent, seqüències simples amb dispositius digitals (robots i ordinadors) i sense, per resoldre un repte concret."
+        },
+        "CE-1.1": {
+          "comp": "CE1",
+          "text": "Identificar necessitats o reptes concrets de l’entorn proper amb l’acompanyament de l’adult i experts."
+        },
+        "CE-1.2": {
+          "comp": "CE1",
+          "text": "Participar en la creació d’idees que aportin solucions al repte."
+        },
+        "CE-1.3": {
+          "comp": "CE1",
+          "text": "Escollir una idea que doni resposta al repte, tenint-ne en compte els punts forts i els punts febles"
+        },
+        "CE-2.1": {
+          "comp": "CE2",
+          "text": "Afrontar experiències i reptes de la vida quotidiana, reconeixent, amb ajuda, les pròpies fortaleses i debilitats."
+        },
+        "CE-2.2": {
+          "comp": "CE2",
+          "text": "Observar, amb l’ajuda de l’adult, solucions a reptes similars en l’entorn proper, que puguin ajudar a desenvolupar la idea pròpia."
+        },
+        "CE-2.3": {
+          "comp": "CE2",
+          "text": "Detallar la idea cooperativament, de forma verbal o visual, tenint present els materials i les persones necessàries per portar-la a terme, i prenent consciència de la despesa que suposa."
+        },
+        "CE-3.1": {
+          "comp": "CE3",
+          "text": "Organitzar, amb l’ajuda de l’adult, els passos que s’han de seguir per tal desenvolupar la idea triada."
+        },
+        "CE-3.2": {
+          "comp": "CE3",
+          "text": "Participar activament en l’execució del projecte emprenedor seguint la planificació."
+        },
+        "CE-3.3": {
+          "comp": "CE3",
+          "text": "Explicar els passos que s’han seguit a l’hora de tirar endavant el projecte per tal d’avaluar com ha anat."
+        },
+        "CPSAA-1.1": {
+          "comp": "CPSAA1",
+          "text": "Identificar i expressar les emocions, les idees i els sentiments en els diversos contextos. educatius."
+        },
+        "CPSAA-1.2": {
+          "comp": "CPSAA1",
+          "text": "Emprar, amb ajuda, algunes estratègies per a la gestió de les emocions,3 les idees i els comportaments en el dia a dia de l’escola."
+        },
+        "CPSAA-2.1": {
+          "comp": "CPSAA2",
+          "text": "Anomenar els hàbits de vida saludable bàsics i la seva vinculació i importància amb el benestar físic i emocional."
+        },
+        "CPSAA-2.2": {
+          "comp": "CPSAA2",
+          "text": "Adoptar, amb suport del o de la docent, comportaments i hàbits de vida saludable en diverses situacions del context educatiu, valorant la importància del benestar físic i emocional."
+        },
+        "CPSAA-3.1": {
+          "comp": "CPSAA3",
+          "text": "Identificar i respectar les emocions i les experiències dels altres iniciant-se en l’ús d’estratègies d’escolta activa."
+        },
+        "CPSAA-3.2": {
+          "comp": "CPSAA3",
+          "text": "Participar en el treball en equip, escoltant i respectant les aportacions de les altres persones."
+        },
+        "CPSAA-4.1": {
+          "comp": "CPSAA4",
+          "text": "Reconèixer, de manera guiada, les pròpies fortaleses i els aspectes que estan en procés de millora, fent ús de la retroacció rebuda sobre el fer, no sobre el ser."
+        },
+        "CPSAA-4.2": {
+          "comp": "CPSAA4",
+          "text": "Iniciar-se en la resolució dels reptes d’aprenentatge en situacions d’aula amb esforç, demanant suport després d’haverho intentat de forma autònoma."
+        },
+        "CPSAA-4.3": {
+          "comp": "CPSAA4",
+          "text": "Enumerar de forma guiada les diverses posicions que es poden adoptar respecte a una mateixa situació sobre la qual es vulgui reflexionar, mostrant respecte i interès."
+        },
+        "CPSAA-4.4": {
+          "comp": "CPSAA4",
+          "text": "Diferenciar, amb modelatge, si una informació rebuda és certa o no, tant en els aprenentatges escolars com en les relacions personals en el context educatiu."
+        },
+        "CPSAA-5.1": {
+          "comp": "CPSAA5",
+          "text": "Mostrar, amb acompanyament del o de la docent, que ha entès els objectius d’aprenentatge, a través de diferents llenguatges (verbal, gràfic, corporal, etc.) iniciant-se en els processos de metacognició."
+        },
+        "CPSAA-5.3": {
+          "comp": "CPSAA5",
+          "text": "Fer servir, amb modelatge de l’adult, algunes estratègies d’aprenentatge que millorin la comprensió i els aprenentatges a fer en contextos educatius."
+        },
+        "CPSAA-5.4": {
+          "comp": "CPSAA5",
+          "text": "Aplicar, amb modelatge, instruments i estratègies d’autoavaluació i coavaluació, en processos d’autoregulació de l’aprenentatge."
+        },
+        "MAT-1.1": {
+          "comp": "MAT1",
+          "text": "Iniciar-se en la interpretació de la informació d’un problema i d’una situació de la vida quotidiana responent a les preguntes plantejades o fent noves preguntes.",
+          "pagina": 4
+        },
+        "MAT-1.2": {
+          "comp": "MAT1",
+          "text": "Proposar representacions matemàtiques, amb recursos manipulatius, gràfics i digitals, orientades a la resolució de problemes i de situacions de la vida quotidiana.",
+          "pagina": 4
+        },
+        "MAT-2.1": {
+          "comp": "MAT2",
+          "text": "Emprar estratègies i formes pròpies de raonar per resoldre un problema i explicar el procés.",
+          "pagina": 5
+        },
+        "MAT-2.2": {
+          "comp": "MAT2",
+          "text": "Explorar, compartir i resoldre un mateix problema a partir de diferents propostes, parlant-ne sense biaix de gènere.",
+          "pagina": 5
+        },
+        "MAT-2.3": {
+          "comp": "MAT2",
+          "text": "Comprovar que les solucions obtingudes es corresponen amb la pregunta formulada relacionant les solucions amb la pregunta.",
+          "pagina": 5
+        },
+        "MAT-3.1": {
+          "comp": "MAT3",
+          "text": "Iniciar-se en la realització de conjectures matemàtiques investigant patrons i propietats, fent deduccions i comprovant-les.",
+          "pagina": 6
+        },
+        "MAT-3.2": {
+          "comp": "MAT3",
+          "text": "Proposar exemples de problemes i situacions i explicant com es poden resoldre matemàticament.",
+          "pagina": 6
+        },
+        "MAT-3.3": {
+          "comp": "MAT3",
+          "text": "Incorporar la utilització de la visualització i del raonament geomètric com a forma de raonament per entendre i gestionar la informació referida a l’espai.",
+          "pagina": 6
+        },
+        "MAT-4.1": {
+          "comp": "MAT4",
+          "text": "Descriure rutines i activitats senzilles que es realitzin pas a pas, en situacions de l’aula i de la vida quotidiana.",
+          "pagina": 7
+        },
+        "MAT-4.2": {
+          "comp": "MAT4",
+          "text": "Descompondre un problema o situació de la vida quotidiana en tasques concretes, abordant-les d’una en una per poder trobar la solució global.",
+          "pagina": 7
+        },
+        "MAT-4.3": {
+          "comp": "MAT4",
+          "text": "Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.",
+          "pagina": 7
+        },
+        "MAT-4.4": {
+          "comp": "MAT4",
+          "text": "Explicar instruccions pas a pas per resoldre un problema i d’altres de similars provant i duent a terme possibles solucions amb dispositius digitals i sense.",
+          "pagina": 7
+        },
+        "MAT-5.1": {
+          "comp": "MAT5",
+          "text": "Reconèixer connexions entre els diferents elements matemàtics relacionant i ampliar coneixements en un context matemàtic.",
+          "pagina": 8
+        },
+        "MAT-5.2": {
+          "comp": "MAT5",
+          "text": "Reconèixer les matemàtiques presents en la vida quotidiana i en altres àrees en situacions en què se’n pugui fer ús.",
+          "pagina": 8
+        },
+        "MAT-6.1": {
+          "comp": "MAT6",
+          "text": "Seleccionar el llenguatge matemàtic bàsic present en la vida quotidiana donant-li significat.",
+          "pagina": 9
+        },
+        "MAT-6.2": {
+          "comp": "MAT6",
+          "text": "Explicar idees i processos matemàtics utilitzats en la resolució d’un problema o justificant la solució obtinguda de forma verbal, amb l’ajuda del gest o de la representació gràfica.",
+          "pagina": 9
+        },
+        "MAT-7.1": {
+          "comp": "MAT7",
+          "text": "Reconèixer les pròpies emocions en abordar nous reptes matemàtics, sent proactiu en la cerca de possibles solucions, demanant ajuda només després d’un primer intent.",
+          "pagina": 10
+        },
+        "MAT-7.2": {
+          "comp": "MAT7",
+          "text": "Expressar actituds positives davant de nous reptes matemàtics, com ara la predisposició i la receptivitat, entenent l’error com una oportunitat d’aprenentatge.",
+          "pagina": 10
+        },
+        "MAT-8.1": {
+          "comp": "MAT8",
+          "text": "Participar en el treball en equip, tant en entorn presencial com virtual, escoltant les altres persones reconeixent les seves aportacions, en situacions en què es comparteixi i construeixi coneixement matemàtic de manera conjunta.",
+          "pagina": 11
+        }
+      },
+      "sabers": {
+        "M1-1": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Comptatge",
+          "text": "Ús d’estratègies variades de comptatge i recompte sistemàtic en situacions de la vida quotidiana amb quantitats fins al 199 adquirint una base sòlida en la comprensió i maneig d’aquestes quantitats.",
+          "pagina": 12
+        },
+        "M1-2": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Realització d’estimacions raonades de quantitats en contextos de resolució de problemes.",
+          "pagina": 12
+        },
+        "M1-3": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Domini de la lectura, representació (inclosa la recta numèrica), composició, descomposició de nombres naturals fins al 199.",
+          "pagina": 12
+        },
+        "M1-4": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Exploració de la representació d’una mateixa quantitat de diferents maneres (manipulativa, gràfica o numèrica) i estratègies d’elecció de la representació adequada per a cada situació problematitzada fent especial esment al nombre 10.",
+          "pagina": 12
+        },
+        "M1-5": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Familiarització d’estratègies de càlcul mental amb nombres naturals fins al 199, posant especial atenció al rang 1-20 en situacions en què es treballi la descomposició de dígits, especialment el 10, dobles i quasi dobles.",
+          "pagina": 12
+        },
+        "M1-6": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Pràctica de la suma i la resta de nombres naturals amb flexibilitat i sentit en situacions contextualitzades, usant estratègies i eines de resolució i propietats.",
+          "pagina": 12
+        },
+        "M1-7": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Aplicació de les relacions que es generen en les operacions fent ús del sistema de numeració de base deu fins al 199.",
+          "pagina": 12
+        },
+        "M1-8": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Comparació i ordenació dels nombres naturals en contextos de la vida quotidiana.",
+          "pagina": 13
+        },
+        "M1-9": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Identificació de les relacions entre la suma i la resta descobrint la seva aplicació en contextos quotidians.",
+          "pagina": 13
+        },
+        "M1-10": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Educació financera",
+          "text": "Reconeixement del sistema monetari europeu: monedes i bitllets d’euro (1, 2, 5, 10, 20 i 50), valor i equivalència.",
+          "pagina": 13
+        },
+        "M1-11": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Magnitud",
+          "text": "Apreciació dels atributs mesurables dels objectes (longitud, massa, capacitat), distàncies i temps.",
+          "pagina": 13
+        },
+        "M1-12": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Magnitud",
+          "text": "Introducció de les unitats convencionals (metre, quilo i litre) i no convencionals en situacions en què es facin mesuraments en el context escolar o de la vida quotidiana.",
+          "pagina": 13
+        },
+        "M1-13": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Magnitud",
+          "text": "Reconeixement de les unitats de mesura del temps (any, mes, setmana, dia i hora) en situacions de la vida quotidiana.",
+          "pagina": 13
+        },
+        "M1-14": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Mesura",
+          "text": "Aplicació de processos de mesura a través d’una repetició d’una unitat i a través de la utilització d’instruments no convencionals.",
+          "pagina": 13
+        },
+        "M1-15": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Mesura",
+          "text": "Experimentació de processos de mesura amb instruments convencionals (regles, cintes mètriques, balances, calendaris...) en contextos quotidians.",
+          "pagina": 13
+        },
+        "M1-16": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions",
+          "text": "Selecció d’estratègies de comparació directa i ordenació de mesures de la mateixa magnitud segons la demanda del problema.",
+          "pagina": 13
+        },
+        "M1-17": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions",
+          "text": "Estimació de mesures (distàncies, mides, masses, capacitats...) cercant formes de comparar-les amb altres mesures.",
+          "pagina": 13
+        },
+        "M1-18": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues o tres dimensions",
+          "text": "Identificació i classificació de formes geomètriques de dues dimensions en objectes de la vida quotidiana tenint en compte els seus elements.",
+          "pagina": 13
+        },
+        "M1-19": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues o tres dimensions",
+          "text": "Introducció d’estratègies i tècniques de construcció de composició i descomposició de formes geomètriques senzilles d’una, dues o tres dimensions de forma manipulativa.",
+          "pagina": 13
+        },
+        "M1-20": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues o tres dimensions",
+          "text": "Introducció del vocabulari geomètric bàsic en la descripció verbal dels elements i les propietats de formes geomètriques senzilles.",
+          "pagina": 13
+        },
+        "M1-21": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues o tres dimensions",
+          "text": "Reconeixement de les propietats de formes geomètriques de dues i tres dimensions explorant amb materials manipulables (mecanos, tangram, jocs de figures…) i també amb eines digitals.",
+          "pagina": 13
+        },
+        "M1-22": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Localització i sistemes de representació",
+          "text": "Descripció de la posició relativa d’objectes en l’espai amb relació a un mateix amb el vocabulari adequat (a dalt, a baix, davant, darrere, entremig, a prop, lluny…) i també de dos objectes entre si (junts, separats, un sobre l’altre, etc.) en situacions d’interpretació de moviments.",
+          "pagina": 14
+        },
+        "M1-23": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Localització i sistemes de representació",
+          "text": "Representació i elaboració d’itineraris senzills amb referents de l’entorn proper.",
+          "pagina": 14
+        },
+        "M1-24": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Moviments i transformacions",
+          "text": "Construcció de figures a partir de moviments, girs, fent simetries, superposant figures per comprovar semblances, diferències, encaixos, fer noves agrupacions…",
+          "pagina": 14
+        },
+        "M1-25": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Utilització de models geomètrics en la resolució de problemes relacionats amb els altres sentits.",
+          "pagina": 14
+        },
+        "M1-26": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Reconeixement de l’entorn a través de les relacions geomètriques.",
+          "pagina": 14
+        },
+        "M1-27": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Reconeixement i representació d’una figura en tres dimensions a partir d’una fotografia o fent una predicció de la part oculta d’un cos.",
+          "pagina": 14
+        },
+        "M1-28": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Representació d’un espai conegut de manera que es pugui identificar.",
+          "pagina": 14
+        },
+        "M1-29": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Reconeixement d’objectes des de diverses perspectives.",
+          "pagina": 14
+        },
+        "M1-30": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Composició i descomposició de figures manipulant-les.",
+          "pagina": 14
+        },
+        "M1-31": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Patrons",
+          "text": "Agrupació d’elements a partir de semblances i diferències d’objectes, en aspectes diversos, i ordenació seguint criteris qualitatius i quantitatius.",
+          "pagina": 14
+        },
+        "M1-32": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Patrons",
+          "text": "Exploració d’estratègies per identificar, descriure, completar i estendre seqüències a partir de regularitats en una col·lecció de nombres, figures o imatges.",
+          "pagina": 14
+        },
+        "M1-33": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Model matemàtic",
+          "text": "Descoberta d’estratègies de modelització de situacions de la vida quotidiana mitjançant dibuixos, esquemes, diagrames, objectes manipulables, dramatitzacions…",
+          "pagina": 14
+        },
+        "M1-34": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Comprensió de l’expressió de relacions d’igualtat i desigualtat amb els signes = i ≠, < i > entre expressions que incloguin operacions.",
+          "pagina": 14
+        },
+        "M1-35": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Comprensió i representació de la igualtat com a expressió d’una relació d’equivalència entre dos elements i obtenció de dades senzilles desconegudes (representades a través d’un símbol) en qualsevol dels dos elements.",
+          "pagina": 14
+        },
+        "M1-36": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Identificació dels canvis que es produeixen com a resultat d’una acció.",
+          "pagina": 14
+        },
+        "M1-37": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Pensament computacional",
+          "text": "Descoberta i comprensió d’estratègies quan s’interpreten, modifiquen o creen algorismes senzills que incorporen processos seqüencials i instruccions de bucle i condicionals.",
+          "pagina": 15
+        },
+        "M1-38": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Inferència: recollir dades per resoldre preguntes",
+          "text": "Reconeixement i formulació de preguntes en situacions properes que es resolen recollint dades.",
+          "pagina": 15
+        },
+        "M1-39": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Inferència: recollir dades per resoldre preguntes",
+          "text": "Organització i estratègies per a la recollida de dades.",
+          "pagina": 15
+        },
+        "M1-40": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Representació gràfica i interpretació de les dades recollides (tenint en compte la classificació de les dades, la durada de la recollida i el context).",
+          "pagina": 15
+        },
+        "M1-41": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Introducció a la lectura i interpretació de la freqüència absoluta.",
+          "pagina": 15
+        },
+        "M1-42": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Identificació dels elements que intervenen en els gràfics estadístics de fets o situacions de la vida quotidiana.",
+          "pagina": 15
+        },
+        "M1-43": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Predictibilitat i incertesa: atzar i probabilitat",
+          "text": "Reconeixement en situacions concretes de si un esdeveniment és impossible, possible o segur, i fins a quin punt és més o menys possible.",
+          "pagina": 15
+        },
+        "M1-44": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions pròpies",
+          "text": "Identificació i expressió de les pròpies emocions en situacions d’aprenentatge de les matemàtiques amb curiositat i iniciativa envers aquests aprenentatges.",
+          "pagina": 15
+        },
+        "M1-45": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions pròpies",
+          "text": "Adquisició d’autonomia i estratègies per a la presa de decisions en situacions de resolució de problemes, tant per donar resposta a la situació plantejada com per fer-se altres preguntes i continuar aprenent.",
+          "pagina": 15
+        },
+        "M1-46": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions pròpies",
+          "text": "Identificació de la contribució de les matemàtiques (numeració, geometria, estadística…) als diversos àmbits de coneixement humà des d’una perspectiva de gènere.",
+          "pagina": 15
+        },
+        "M1-47": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Treball en equip, inclusió, respecte i diversitat",
+          "text": "Participació activa en el treball en equip en matemàtiques valorant i incorporant les idees de tots i totes.",
+          "pagina": 15
+        },
+        "M1-48": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Treball en equip, inclusió, respecte i diversitat",
+          "text": "Identificació i rebuig d’actituds discriminatòries mostrant sensibilitat i respecte envers les diferències individuals, també les referents a la diversitat de gènere, presents a l’aula.",
+          "pagina": 15
+        }
+      }
+    },
+    {
+      "criteris": {
+        "CC-1.1": {
+          "comp": "CC1",
+          "text": "Descriure les principals transformacions històriques en diferents èpoques i societats, relacionant-les amb els canvis i continuïtats en l’entorn, i comprenent les connexions entre passat, present i futur i la seva influència en la construcció de la pròpia identitat"
+        },
+        "CC-1.2": {
+          "comp": "CC1",
+          "text": "Contrastar les característiques de la pròpia societat, configurada per persones de diversos orígens, llengües, costums, amb altres societats, mostrant una actitud respectuosa i inclusiva."
+        },
+        "CC-1.3": {
+          "comp": "CC1",
+          "text": "Aplicar algunes habilitats socials que contribueixen a la convivència a l’aula i al centre, a partir de l’autoestima, el respecte i la confiança en un mateix i en les altres persones."
+        },
+        "CC-2.1": {
+          "comp": "CC2",
+          "text": "Descriure els mecanismes de funcionament de la participació ciutadana i democràtica, descobrint diferents institucions municipals i el paper que tenen en la presa de decisions per a la comunitat."
+        },
+        "CC-2.2": {
+          "comp": "CC2",
+          "text": "Participar en la comunitat escolar i la vida social realitzant activitats, assumint responsabilitats i establint acords de forma dialogada i democràtica, emprant un llenguatge inclusiu i no violent."
+        },
+        "CC-3.1": {
+          "comp": "CC3",
+          "text": "Dur a terme accions que contribueixen al benestar individual i col·lectiu de la societat, fomenten l’equitat, la igualtat de gènere i les conductes no sexistes, reconeixent models positius en la societat i al llarg de la història."
+        },
+        "CC-3.3": {
+          "comp": "CC3",
+          "text": "Analitzar la importància demogràfica, cultural i econòmica de les migracions en l’actualitat, valorant la diversitat i manifestant empatia i respecte per les cultures, per contribuir al benestar individual i col·lectiu de la societat."
+        },
+        "CC-4.1": {
+          "comp": "CC4",
+          "text": "Fer prediccions dels possibles efectes que té la intervenció humana sobre els elements del medi natural social i cultural, proposant possibles solucions."
+        },
+        "CC-4.2": {
+          "comp": "CC4",
+          "text": "Desenvolupar accions de sostenibilitat conseqüents amb el respecte, la cura i la protecció de les persones i el patrimoni natural i cultural."
+        },
+        "CD-1.1": {
+          "comp": "CD1",
+          "text": "Utilitzar, de manera guiada, cercadors genèrics fent ús d’opcions i d’estratègies senzilles a Internet en relació amb el repte plantejat."
+        },
+        "CD-1.2": {
+          "comp": "CD1",
+          "text": "Identificar, de manera guiada, criteris de validesa (font digital, autoria, data d’actualització, etc.) per verificar la informació obtinguda a les cerques a Internet"
+        },
+        "CD-1.3": {
+          "comp": "CD1",
+          "text": "Utilitzar, de manera guiada, recursos digitals organitzant i emmagatzemant la informació obtinguda a les cerques a Internet amb una actitud crítica sobre els continguts que s’obtenen."
+        },
+        "CD-2.1": {
+          "comp": "CD2",
+          "text": "Crear i editar documents i presentacions pròpies utilitzant les eines de format (processador de textos i aplicacions) i incorporant taules en activitats basades en un context real i proper"
+        },
+        "CD-2.2": {
+          "comp": "CD2",
+          "text": "Crear i editar, amb la guia del o de la docent, vídeos, imatges, àudios i programes informàtics senzills en un context real i proper."
+        },
+        "CD-2.3": {
+          "comp": "CD2",
+          "text": "Indicar la font dels textos i les imatges utilitzades en les produccions digitals."
+        },
+        "CD-3.1": {
+          "comp": "CD3",
+          "text": "Comunicar-se a través del correu electrònic amb els companys i companyes de classe i amb els i les docents utilitzant-ne les funcions bàsiques (destinatari, assumpte, cos, signatura i fitxers adjunts)."
+        },
+        "CD-3.2": {
+          "comp": "CD3",
+          "text": "Utilitzar les funcions de col·laboració de les aplicacions que s’usen en les produccions digitals."
+        },
+        "CD-3.3": {
+          "comp": "CD3",
+          "text": "Fer servir les funcions bàsiques dels entorns virtuals d’aprenentatge (accedir-hi, lliurar tasques, rebre retroacció, etc.)."
+        },
+        "CD-4.1": {
+          "comp": "CD4",
+          "text": "Adoptar mesures de seguretat dels comptes i dels dispositius en entorns personals i educatius, a partir d’accions senzilles (generant contrasenyes segures i privades, tancant les sessions, etc.)."
+        },
+        "CD-4.4": {
+          "comp": "CD4",
+          "text": "Evitar els riscos físics, de manera guiada, mantenint una postura saludable a partir de criteris ergonòmics en l’ús de tecnologies."
+        },
+        "CD-4.5": {
+          "comp": "CD4",
+          "text": "Identificar, de manera guiada, els riscos emocionals en l’ús de tecnologies."
+        },
+        "CD-4.6": {
+          "comp": "CD4",
+          "text": "Utilitzar, de manera guiada, els recursos del centre i els recursos personals amb eficiència i sostenibilitat (impressions, optimització de l’espai virtual, malbaratament energètic, etc.)."
+        },
+        "CD-5.1": {
+          "comp": "CD5",
+          "text": "Programar, amb l’orientació del o de la docent, seqüències simples amb programació per blocs amb dispositius digitals (robots, plaques programables i ordinadors) per resoldre un repte concret."
+        },
+        "CD-5.2": {
+          "comp": "CD5",
+          "text": "Identificar els elements que formen els robots i les plaques programables (peces estructurals, sensors i actuadors)."
+        },
+        "CD-5.3": {
+          "comp": "CD5",
+          "text": "Reutilitzar materials en el desenvolupament de les solucions a reptes proposats, valorant el seu impacte en la sostenibilitat."
+        },
+        "CE-1.1": {
+          "comp": "CE1",
+          "text": "Detectar de manera compartida i raonada necessitats o reptes de l’entorn proper."
+        },
+        "CE-1.2": {
+          "comp": "CE1",
+          "text": "Plantejar idees creatives que aportin solucions al repte i saberles raonar."
+        },
+        "CE-1.3": {
+          "comp": "CE1",
+          "text": "Escollir una idea que doni resposta al repte, tenint-ne en compte els punts forts i els punts febles, dialogant i reflexionant sobre les seves possibles conseqüències en l’entorn."
+        },
+        "CE-2.1": {
+          "comp": "CE2",
+          "text": "Reconèixer les pròpies fortaleses i debilitats a partir de reptes personals i socials."
+        },
+        "CE-2.2": {
+          "comp": "CE2",
+          "text": "Detectar múltiples solucions a reptes similars en l’entorn proper, que puguin ajudar a desenvolupar la idea pròpia."
+        },
+        "CE-2.3": {
+          "comp": "CE2",
+          "text": "Detallar la idea cooperativament, fent un càlcul aproximat de la despesa que suposa, els materials necessaris i les persones que hi han de col·laborar per portar-la a terme."
+        },
+        "CE-3.1": {
+          "comp": "CE3",
+          "text": "Consensuar els passos que s’han de seguir per desenvolupar la idea triada i com i quan es portaran a terme."
+        },
+        "CE-3.2": {
+          "comp": "CE3",
+          "text": "Participar activament en l’execució del projecte emprenedor prenent decisions de manera cooperativa sobre com desenvolupar-lo."
+        },
+        "CE-3.3": {
+          "comp": "CE3",
+          "text": "Exposar el projecte emprenedor i el resultat obtingut, per tal d’avaluar i autoavaluar el treball realitzat."
+        },
+        "CPSAA-1.1": {
+          "comp": "CPSAA1",
+          "text": "Expressar les emocions, les idees i els sentiments identificantlos en un mateix com a procés per reconèixer-los en els altres quan es troba en els diversos contextos educatius."
+        },
+        "CPSAA-1.2": {
+          "comp": "CPSAA1",
+          "text": "Emprar estratègies ajustades per a la gestió de les emocions, les idees i els comportaments, adaptant-se a les diverses situacions del context educatiu."
+        },
+        "CPSAA-2.1": {
+          "comp": "CPSAA2",
+          "text": "Posar en pràctica, de manera autònoma, hàbits de vida saludable en diverses situacions del context educatiu, valorant la importància del benestar físic i emocional."
+        },
+        "CPSAA-2.2": {
+          "comp": "CPSAA2",
+          "text": "Discriminar entre les activitats o hàbits de l’entorn més proper que promouen la salut física, mental i emocional i les que la poden perjudicar, proporcionant exemples específics de cada tipus."
+        },
+        "CPSAA-3.1": {
+          "comp": "CPSAA3",
+          "text": "Establir relacions entre els comportaments, verbals i no verbals, dels altres amb les emocions que els han generat, identificant les situacions que les provoquen i aplicant estratègies d’escolta activa."
+        },
+        "CPSAA-3.2": {
+          "comp": "CPSAA3",
+          "text": "Col·laborar amb empatia i respecte en el treball en equip, assumint les responsabilitats individuals i reconeixent les opinions alienes."
+        },
+        "CPSAA-4.1": {
+          "comp": "CPSAA4",
+          "text": "Reconèixer les pròpies fortaleses i els aspectes que estan en procés de millora, fent ús de la retroacció rebuda sobre el fer, no sobre el ser."
+        },
+        "CPSAA-4.2": {
+          "comp": "CPSAA4",
+          "text": "Abordar, autònomament, la resolució de reptes d’aprenentatge en les situacions d’aula amb perseverança i esforç, demanant ajuda, si cal, després de cercar diverses solucions."
+        },
+        "CPSAA-4.3": {
+          "comp": "CPSAA4",
+          "text": "Adoptar, amb acompanyament, posicions diverses respecte a una mateixa situació sobre la qual es vulgui reflexionar, mostrant una actitud d’interès, diàleg i respecte."
+        },
+        "CPSAA-4.4": {
+          "comp": "CPSAA4",
+          "text": "Contrastar, amb suport, les informacions rebudes, tant en els aprenentatges escolars com en les relacions personals en el context educatiu."
+        },
+        "CPSAA-5.1": {
+          "comp": "CPSAA5",
+          "text": "Explicar, a través de diferents mitjans i amb acompanyament del o de la docent, els objectius d’aprenentatge i el camí a recórrer per assolir-los."
+        },
+        "CPSAA-5.2": {
+          "comp": "CPSAA5",
+          "text": "Preveure de manera ordenada algunes accions amb bastides11 per enfrontar-se als reptes d’aprenentatge proposats usant els processos de metacognició."
+        },
+        "CPSAA-5.3": {
+          "comp": "CPSAA5",
+          "text": "Utilitzar, amb acompanyament, estratègies d’aprenentatge que millorin la comprensió i els aprenentatges a fer en contextos educatius."
+        },
+        "CPSAA-5.4": {
+          "comp": "CPSAA5",
+          "text": "Utilitzar, amb acompanyament del o de la docent, instruments i estratègies d’autoavaluació i coavaluació, en processos d’autoregulació de l’aprenentatge."
+        },
+        "MAT-1.1": {
+          "comp": "MAT1",
+          "text": "Interpretar la informació d’un problema i d’una situació de la vida quotidiana responent a les preguntes plantejades o fent noves preguntes.",
+          "pagina": 4
+        },
+        "MAT-1.2": {
+          "comp": "MAT1",
+          "text": "Proposar representacions matemàtiques, amb recursos manipulatius, gràfics i digitals, que ajudin en la resolució de problemes i de situacions de la vida quotidiana.",
+          "pagina": 4
+        },
+        "MAT-2.1": {
+          "comp": "MAT2",
+          "text": "Emprar estratègies i formes de raonament diverses per resoldre un problema i explicar-ne el procés.",
+          "pagina": 5
+        },
+        "MAT-2.2": {
+          "comp": "MAT2",
+          "text": "Explorar, compartir i resoldre un mateix problema a partir de diferents propostes, parlant-ne sense biaix de gènere.",
+          "pagina": 5
+        },
+        "MAT-2.3": {
+          "comp": "MAT2",
+          "text": "Demostrar la correcció matemàtica de les solucions d’un problema i la seva coherència en el context plantejat.",
+          "pagina": 5
+        },
+        "MAT-3.1": {
+          "comp": "MAT3",
+          "text": "Formular conjectures matemàtiques senzilles i investigant patrons, propietats i relacions, així com fent deduccions i comprovant-les.",
+          "pagina": 6
+        },
+        "MAT-3.2": {
+          "comp": "MAT3",
+          "text": "Proposar exemples de problemes i situacions, explicant com es poden resoldre raonant i argumentant en les situacions en què calgui aplicar-ho.",
+          "pagina": 6
+        },
+        "MAT-3.3": {
+          "comp": "MAT3",
+          "text": "Incorporar la utilització de la visualització i del raonament geomètric com a forma de raonament per entendre i gestionar la informació referida a l’espai.",
+          "pagina": 6
+        },
+        "MAT-4.1": {
+          "comp": "MAT4",
+          "text": "Descriure rutines i activitats senzilles que es realitzin pas a pas, en situacions de l’aula i de la vida quotidiana.",
+          "pagina": 7
+        },
+        "MAT-4.2": {
+          "comp": "MAT4",
+          "text": "Descompondre un problema o situació de la vida quotidiana en tasques concretes, abordant-les d’una en una per poder trobar la solució global.",
+          "pagina": 7
+        },
+        "MAT-4.3": {
+          "comp": "MAT4",
+          "text": "Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.",
+          "pagina": 7
+        },
+        "MAT-4.4": {
+          "comp": "MAT4",
+          "text": "Definir instruccions pas a pas per resoldre un problema i d’altres de similars provant i duent a terme possibles solucions amb dispositius digitals i sense.",
+          "pagina": 7
+        },
+        "MAT-5.1": {
+          "comp": "MAT5",
+          "text": "Realitzar connexions entre els diferents elements matemàtics valorant-ne la utilitat per raonar i fixar coneixements en un context matemàtic.",
+          "pagina": 8
+        },
+        "MAT-5.2": {
+          "comp": "MAT5",
+          "text": "Interpretar situacions en contextos diversos reconeixent les connexions entre les matemàtiques i la vida quotidiana en situacions en què se’n pugui fer ús (se’n faci ús).",
+          "pagina": 8
+        },
+        "MAT-6.1": {
+          "comp": "MAT6",
+          "text": "Reconèixer i usar llenguatge matemàtic present en el seu entorn donant-li significat.",
+          "pagina": 9
+        },
+        "MAT-6.2": {
+          "comp": "MAT6",
+          "text": "Explicar idees i processos matemàtics utilitzats en la resolució d’un problema o justificant la solució obtinguda de forma verbal, amb l’ajuda del gest, la representació gràfica i també la representació digital.",
+          "pagina": 9
+        },
+        "MAT-7.1": {
+          "comp": "MAT7",
+          "text": "Identificar les pròpies emocions en abordar nous reptes matemàtics, sent proactiu en la cerca de possibles solucions, demanant ajuda, si cal, formulant clarament la pregunta.",
+          "pagina": 10
+        },
+        "MAT-7.2": {
+          "comp": "MAT7",
+          "text": "Mostrar actituds positives davant de nous reptes matemàtics, com ara l’esforç i la flexibilitat, entenent l’error com una oportunitat d’aprenentatge.",
+          "pagina": 10
+        },
+        "MAT-8.1": {
+          "comp": "MAT8",
+          "text": "Col·laborar en el treball en equip, tant en entorn presencial com virtual, assumint-ne responsabilitats per construir coneixement matemàtic.",
+          "pagina": 11
+        },
+        "MAT-8.2": {
+          "comp": "MAT8",
+          "text": "Implicar-se amb el grup, amb empatia i respecte, compartint les pròpies opinions, maneres de fer, estratègies i pensaments tot escoltant i reconeixent les aportacions de les altres persones per enriquir l’aprenentatge propi i col·lectiu.",
+          "pagina": 11
+        }
+      },
+      "sabers": {
+        "M2-1": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Comptatge",
+          "text": "Ús d’estratègies variades del comptatge, recompte sistemàtic i adaptació del comptatge a la mida dels nombres en situacions de la vida quotidiana amb quantitats de fins al 9.999.",
+          "pagina": 16
+        },
+        "M2-2": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Aplicació d’estratègies i tècniques d’interpretació i manipulació de l’ordre de magnitud dels nombres (desenes, centenes i milers).",
+          "pagina": 16
+        },
+        "M2-3": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Realització d’estimacions i aproximacions raonades de quantitats en contextos de resolució de problemes.",
+          "pagina": 16
+        },
+        "M2-4": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Domini de la lectura, representació (inclosa la recta numèrica), composició, descomposició de nombres naturals fins al 9.999.",
+          "pagina": 16
+        },
+        "M2-5": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Familiarització amb les fraccions pròpies amb denominador fins al nombre 10 aprofitant els contextos de la vida quotidiana en què s’ha de descriure una situació.",
+          "pagina": 16
+        },
+        "M2-6": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Posada en pràctica d’estratègies de càlcul mental amb nombres naturals.",
+          "pagina": 16
+        },
+        "M2-7": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Reconeixement d’estratègies de càlcul mental amb fraccions senzilles (½, ⅓ o ¾), com a part d’una col·lecció.",
+          "pagina": 16
+        },
+        "M2-8": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Ús estratègic de les operacions (suma, resta, multiplicació, divisió) per resoldre situacions contextualitzades.",
+          "pagina": 16
+        },
+        "M2-9": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Construcció de les taules de multiplicar amb el suport de la idea del nombre de vegades, suma repetida o disposició en quadrícules i combinacions diverses.",
+          "pagina": 16
+        },
+        "M2-10": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Automatització dels resultats més freqüents i estratègies per trobar la resta.",
+          "pagina": 16
+        },
+        "M2-11": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Maneig de la suma, resta, multiplicació i divisió de nombres naturals resoltes amb flexibilitat i sentit, mentalment, de manera escrita o amb calculadora en situacions contextualitzades, usant estratègies i eines de resolució i propietats.",
+          "pagina": 16
+        },
+        "M2-12": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Aplicació d’estratègies per fer càlculs aproximats de sumes, restes, multiplicacions i divisions amb nombres naturals.",
+          "pagina": 16
+        },
+        "M2-13": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Aplicació de les relacions que es generen en les operacions fent ús del sistema de numeració de base deu fins al 9.999.",
+          "pagina": 16
+        },
+        "M2-14": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Comparació i ordenació dels nombres naturals en contextos de la vida quotidiana copsant el patró que segueix el sistema de numeració decimal.",
+          "pagina": 16
+        },
+        "M2-15": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Ús de les relacions entre les operacions per ajudar a comprendre-les i per agilitzar el càlcul, mental o escrit.",
+          "pagina": 16
+        },
+        "M2-16": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Educació financera",
+          "text": "Aplicació del càlcul i l’estimació de quantitats i canvi (euros i cèntims d’euro) en la vida quotidiana (ingressos, despeses i estalvi), promovent decisions per a una gestió responsable dels diners.",
+          "pagina": 16
+        },
+        "M2-17": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Magnitud",
+          "text": "Utilització dels atributs mesurables dels objectes (longitud, massa, capacitat, superfície, volum i amplitud de l’angle).",
+          "pagina": 17
+        },
+        "M2-18": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Magnitud",
+          "text": "Maneig de les unitats convencionals (km, m, cm, mm; kg, g; l i ml) i no convencionals en situacions de la vida quotidiana.",
+          "pagina": 17
+        },
+        "M2-19": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Magnitud",
+          "text": "Aplicació de la mesura del temps (any, mes, setmana, dia, hora i minuts) i referències de la durada de períodes de temps.",
+          "pagina": 17
+        },
+        "M2-20": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Mesura",
+          "text": "Pràctica d’estratègies per fer mesuraments amb instruments i unitats no convencionals (repetició d’una unitat, ús de quadrícules...) i convencionals.",
+          "pagina": 17
+        },
+        "M2-21": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Mesura",
+          "text": "Realització de mesuraments mitjançant instruments convencionals (regla, cinta mètrica, balança, rellotge analògic i digital).",
+          "pagina": 17
+        },
+        "M2-22": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions",
+          "text": "Ús d’estratègies de comparació i ordenació de mesures de la mateixa magnitud (km, m, cm, mm; kg, g; l i ml) i aplicació d’equivalències entre unitats en problemes de la vida quotidiana que impliquin convertir unitats.",
+          "pagina": 17
+        },
+        "M2-23": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions",
+          "text": "Estimació per comparació de mesures de longitud, massa i capacitat.",
+          "pagina": 17
+        },
+        "M2-24": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions",
+          "text": "Avaluació de resultats de mesuraments i estimacions o càlculs de mesures.",
+          "pagina": 17
+        },
+        "M2-25": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues i tres dimensions",
+          "text": "Identificació i classificació de formes geomètriques de dues o tres dimensions en objectes de la vida quotidiana atenent als seus elements i a les relacions entre ells.",
+          "pagina": 17
+        },
+        "M2-26": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues i tres dimensions",
+          "text": "Utilització d’estratègies i tècniques de construcció de formes geomètriques de dues dimensions per composició i descomposició, a través de materials manipulables, instruments de dibuix (regle i cartabó) i aplicacions informàtiques.",
+          "pagina": 17
+        },
+        "M2-27": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues i tres dimensions",
+          "text": "Ús del vocabulari geomètric en la descripció verbal dels elements i les propietats de formes geomètriques.",
+          "pagina": 17
+        },
+        "M2-28": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues i tres dimensions",
+          "text": "Experimentació amb les propietats de les formes geomètriques de dues i tres dimensions amb materials manipulables (quadrícules, geoplans, policubs...) i també amb eines digitals (programes de geometria dinàmica, realitat augmentada, robòtica educativa...).",
+          "pagina": 17
+        },
+        "M2-29": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Localització i sistemes de representació",
+          "text": "Descripció de la posició relativa d’objectes en l’espai o representacions d’aquests utilitzant vocabulari geomètric adequat (paral·lel, perpendicular, oblic, dreta, esquerra, etc.).",
+          "pagina": 17
+        },
+        "M2-30": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Localització i sistemes de representació",
+          "text": "Descripció i interpretació de moviments, amb relació a un mateix o a altres punts de referència utilitzant vocabulari geomètric adequat.",
+          "pagina": 17
+        },
+        "M2-31": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Localització i sistemes de representació",
+          "text": "Interpretació d’itineraris en plànols fent servir suports físics i virtuals.",
+          "pagina": 18
+        },
+        "M2-32": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Moviments i transformacions",
+          "text": "Identificació de figures transformades mitjançant translacions, girs ampliacions/reduccions i simetries en elements de l’entorn que ens envolta.",
+          "pagina": 18
+        },
+        "M2-33": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Moviments i transformacions",
+          "text": "Generació de figures transformades a partir de simetries i translacions d’un patró inicial i predicció del resultat.",
+          "pagina": 18
+        },
+        "M2-34": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Identificació de models geomètrics en la resolució de problemes semblants.",
+          "pagina": 18
+        },
+        "M2-35": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Aplicació d’estratègies en el càlcul de perímetres de figures planes utilitzant-les en la resolució de problemes de la vida quotidiana.",
+          "pagina": 18
+        },
+        "M2-36": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Reconeixement de relacions geomètriques en l’art, les ciències i la vida quotidiana.",
+          "pagina": 18
+        },
+        "M2-37": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Ús de punts de referència per indicar una posició o bé un desplaçament fet en un context conegut.",
+          "pagina": 18
+        },
+        "M2-38": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament, modelització i visualització geomètrica",
+          "text": "Ús de les visualitzacions dels moviments d’un cos per identificar una figura i raonant els resultats obtinguts.",
+          "pagina": 18
+        },
+        "M2-39": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Patrons",
+          "text": "Identificació, descripció verbal, representació i predicció raonada de termes a partir de les regularitats en una col·lecció de nombres, figures o imatges.",
+          "pagina": 18
+        },
+        "M2-40": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Patrons",
+          "text": "Exploració i adquisició d’estratègies per identificar, descriure, completar i estendre seqüències a partir de regularitats en una col·lecció de nombres, figures o imatges.",
+          "pagina": 18
+        },
+        "M2-41": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Model matemàtic",
+          "text": "Modelització de situacions de la vida quotidiana de forma pautada usant representacions matemàtiques (gràfiques, taules...).",
+          "pagina": 18
+        },
+        "M2-42": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Utilització de relacions d’igualtat i desigualtat i ús dels signes = i ≠ entre expressions que incloguin operacions i les seves propietats.",
+          "pagina": 18
+        },
+        "M2-43": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Expressió de la igualtat com a equivalència entre dos elements i obtenció de dades senzilles desconegudes (representades a través d’un símbol) en qualsevol dels dos elements.",
+          "pagina": 18
+        },
+        "M2-44": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Representació de la relació major que i menor que, i ús dels signes < i >.",
+          "pagina": 18
+        },
+        "M2-45": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Identificació del canvi com a resultat d’una acció i de l’acció que pot revertir-la.",
+          "pagina": 18
+        },
+        "M2-46": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Pensament computacional",
+          "text": "Comprensió i aplicació d’estratègies quan s’interpreten, modifiquen o creen algorismes senzills de programació per blocs que incorporen: diferenciació entre processos seqüencials i paral·lels; comprensió de les instruccions de bucle i condicionals; comprensió de la gestió de dades amb variables; ús d’operadors lògics i d’esdeveniments.",
+          "pagina": 18
+        },
+        "M2-47": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Inferència: recollir dades per resoldre preguntes",
+          "text": "Reconeixement i formulació de preguntes en situacions properes que es resolen recollint dades.",
+          "pagina": 19
+        },
+        "M2-48": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Inferència: recollir dades per resoldre preguntes",
+          "text": "Organització i estratègies per a la recollida de dades.",
+          "pagina": 19
+        },
+        "M2-49": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Inferència: recollir dades per resoldre preguntes",
+          "text": "Presa de decisions a partir de les dades.",
+          "pagina": 19
+        },
+        "M2-50": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Representació gràfica i interpretació de les dades recollides (tenint en compte la classificació de les dades, la durada de la recollida i el context).",
+          "pagina": 19
+        },
+        "M2-51": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Iniciació en la representació de dades amb eines digitals, entre d’altres.",
+          "pagina": 19
+        },
+        "M2-52": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Interpretació de la freqüència absoluta i la moda de la situació a analitzar.",
+          "pagina": 19
+        },
+        "M2-53": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Utilització de la lectura i de la interpretació de gràfics estadístics de la vida quotidiana (pictogrames, gràfics de barres, histogrames...).",
+          "pagina": 19
+        },
+        "M2-54": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Predictibilitat i incertesa: atzar i probabilitat",
+          "text": "Discriminació de situacions susceptibles de ser predites per poder saber si un fenomen és impossible, possible o segur.",
+          "pagina": 19
+        },
+        "M2-55": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Predictibilitat i incertesa: atzar i probabilitat",
+          "text": "Comparació de la probabilitat de dos successos de forma intuïtiva.",
+          "pagina": 19
+        },
+        "M2-56": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions",
+          "text": "Identificació de les pròpies emocions i de les dels altres en contextos d’aprenentatge de les matemàtiques, fomentant la iniciativa i tolerància en l’alumnat quan s’enfronten a aquestes situacions.",
+          "pagina": 19
+        },
+        "M2-57": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions",
+          "text": "Foment de l’autonomia i estratègies per a la presa de decisions en situacions de resolució de problemes tant per donar resposta a la situació plantejada com per fer-se altres preguntes i continuar aprenent.",
+          "pagina": 19
+        },
+        "M2-58": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions",
+          "text": "Valoració de la contribució de les matemàtiques (numeració, geometria, estadística...) als diferents àmbits del coneixement humà des d’una perspectiva de gènere.",
+          "pagina": 19
+        },
+        "M2-59": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Treball en equip, inclusió, respecte i diversitat",
+          "text": "Descoberta i ús de les tècniques cooperatives en el treball en equip en matemàtiques, escolta activa i respecte pel treball dels altres.",
+          "pagina": 19
+        },
+        "M2-60": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Treball en equip, inclusió, respecte i diversitat",
+          "text": "Identificació i rebuig d’actituds discriminatòries mostrant sensibilitat i respecte envers les diferències individuals, també les referents a la diversitat de gènere, presents a l’aula.",
+          "pagina": 19
+        }
+      }
+    },
+    {
+      "criteris": {
+        "CC-1.1": {
+          "comp": "CC1",
+          "text": "Explicar les relacions de causalitat entre moments històrics rellevants en la nostra societat i en altres i els canvis i continuïtats en l’entorn, identificant els fets i les accions humanes que han influït en la construcció de la pròpia identitat."
+        },
+        "CC-1.2": {
+          "comp": "CC1",
+          "text": "Mostrar una actitud respectuosa i inclusiva cap a la diversitat cultural, comprenent i valorant positivament els elements que configuren la pròpia identitat i la dels altres."
+        },
+        "CC-1.3": {
+          "comp": "CC1",
+          "text": "Aplicar les habilitats socials que contribueixen a establir relacions de convivència a l’aula, al centre i a l’entorn proper"
+        },
+        "CC-4.1": {
+          "comp": "CC4",
+          "text": "Fer prediccions dels possibles efectes de la intervenció humana sobre els elements del medi natural social i cultural, involucrant-se en la seva resolució."
+        },
+        "CC-4.2": {
+          "comp": "CC4",
+          "text": "Participar en la construcció de models de convivència i d’organització social sostenibles en el temps basats en la cooperació, la cura i la protecció de l’entorn i el respecte a les persones."
+        },
+        "CC-4.3": {
+          "comp": "CC4",
+          "text": "Proposar accions de conservació, protecció i millora del patrimoni natural i cultural."
+        },
+        "CD-1.1": {
+          "comp": "CD1",
+          "text": "Utilitzar de forma autònoma cercadors genèrics fent ús d’opcions i d’estratègies senzilles en relació amb el repte plantejat."
+        },
+        "CD-1.2": {
+          "comp": "CD1",
+          "text": "Verificar, de manera guiada, la validesa (font digital, autoria, data d’actualització, etc.) i la fiabilitat de la informació en relació amb el repte plantejat."
+        },
+        "CD-1.3": {
+          "comp": "CD1",
+          "text": "Organitzar i emmagatzemar, de manera guiada, la informació trobada amb recursos digitals, amb una actitud crítica sobre els continguts que s’obtenen"
+        },
+        "CD-1.4": {
+          "comp": "CD1",
+          "text": "Recuperar, de manera guiada, la informació emmagatzemada necessària per donar resposta al repte plantejat."
+        },
+        "CD-2.1": {
+          "comp": "CD2",
+          "text": "Seleccionar el format (text, taula, imatge, àudio, vídeo, esquemes i mapes conceptuals) més adient de les produccions digitals que es desenvoluparan en activitats pròpies del context escolar."
+        },
+        "CD-2.2": {
+          "comp": "CD2",
+          "text": "Crear i editar produccions digitals senzilles de manera autònoma en activitats pròpies del context escolar."
+        },
+        "CD-2.3": {
+          "comp": "CD2",
+          "text": "Citar l’autoria en l’elaboració de produccions, tant si són de creació pròpia com d’altres persones."
+        },
+        "CD-3.1": {
+          "comp": "CD3",
+          "text": "Comunicar-se a través del correu electrònic amb els companys i companyes de classe i amb els i les docents utilitzantne les funcions avançades (signatura automàtica, organització de missatges, programació d’enviaments, etc.)."
+        },
+        "CD-3.2": {
+          "comp": "CD3",
+          "text": "Realitzar productes digitals de manera col·laborativa, tant per a creacions digitals com per a l’organització del treball en grup."
+        },
+        "CD-3.3": {
+          "comp": "CD3",
+          "text": "Fer servir els entorns virtuals d’aprenentatge per interactuar amb els companys i companyes i els i les docents a través de fòrums, amb respecte i correcció."
+        },
+        "CD-4.1": {
+          "comp": "CD4",
+          "text": "Adoptar mesures de seguretat dels comptes i dispositius en entorns personals i educatius, a partir d’accions senzilles (generant contrasenyes segures i privades, mantenint actualitzat el programari, tancant les sessions, no cedint dades sensibles, etc.)."
+        },
+        "CD-4.4": {
+          "comp": "CD4",
+          "text": "Evitar els riscos físics, de manera autònoma, mantenint una postura saludable a partir de criteris ergonòmics en l’ús de tecnologies."
+        },
+        "CD-4.5": {
+          "comp": "CD4",
+          "text": "Evitar els riscos emocionals, prevenint conductes addictives i d’assetjament de manera guiada, en l’ús de tecnologies."
+        },
+        "CD-4.6": {
+          "comp": "CD4",
+          "text": "Utilitzar, de manera autònoma, els recursos del centre i els recursos personals amb eficiència i sostenibilitat (impressions, optimització de l’espai virtual, malbaratament energètic, etc.)."
+        },
+        "CD-5.1": {
+          "comp": "CD5",
+          "text": "Desenvolupar algorismes senzills amb programació per blocs per resoldre de manera creativa un problema concret."
+        },
+        "CD-5.2": {
+          "comp": "CD5",
+          "text": "Dissenyar i implementar construccions i estructures senzilles per resoldre reptes proposats a través de la robòtica."
+        },
+        "CD-5.3": {
+          "comp": "CD5",
+          "text": "Reutilitzar materials en el desenvolupament de les solucions a reptes proposats, valorant el seu impacte econòmic i en la sostenibilitat."
+        },
+        "CE-1.1": {
+          "comp": "CE1",
+          "text": "Analitzar de manera crítica les necessitats o reptes de l’entorn proper de forma dialògica i participativa."
+        },
+        "CE-1.2": {
+          "comp": "CE1",
+          "text": "Elaborar solucions creatives i originals, saber-les argumentar i generar-ne de noves a partir del diàleg i fent ús de tècniques creatives."
+        },
+        "CE-1.3": {
+          "comp": "CE1",
+          "text": "Escollir una idea que doni resposta al repte, tenint-ne en compte els punts forts i els punts febles, dialogant i reflexionant sobre les seves possibles conseqüències en l’entorn i valorant-ne la viabilitat."
+        },
+        "CE-2.1": {
+          "comp": "CE2",
+          "text": "Reconèixer les pròpies fortaleses i treballar les debilitats afrontant els reptes personals i socials amb esperit de superació."
+        },
+        "CE-2.2": {
+          "comp": "CE2",
+          "text": "Identificar, en l’entorn, solucions a reptes similars i recursos materials i humans que puguin ajudar a desenvolupar la idea pròpia."
+        },
+        "CE-2.3": {
+          "comp": "CE2",
+          "text": "Detallar la idea cooperativament tenint present la seva viabilitat i identificant els recursos materials i humans necessaris."
+        },
+        "CE-3.1": {
+          "comp": "CE3",
+          "text": "Concretar els passos que s’han de seguir per desenvolupar la idea triada, com i quan es farà cada tasca i com es repartiran els responsabilitats."
+        },
+        "CE-3.2": {
+          "comp": "CE3",
+          "text": "Executar el projecte emprenedor planificat, prenent decisions col·lectivament i mostrant el resultat obtingut."
+        },
+        "CE-3.3": {
+          "comp": "CE3",
+          "text": "Exposar formalment el projecte emprenedor per tal d’autoavaluar i coavaluar el treball realitzat, aportant propostes de millora."
+        },
+        "CPSAA-1.1": {
+          "comp": "CPSAA1",
+          "text": "Regular les emocions i els sentiments en diferents situacions d’interacció social."
+        },
+        "CPSAA-1.2": {
+          "comp": "CPSAA1",
+          "text": "Emprar, de manera autònoma, estratègies per a la gestió de les emocions, les idees i els comportaments, valorant-ne tant l’eficàcia com les conseqüències en situacions del context educatiu"
+        },
+        "CPSAA-2.1": {
+          "comp": "CPSAA2",
+          "text": "Aplicar propostes raonades de millora d’hàbits personals i col·lectius de vida saludable en situacions del context educatiu, valorant la importància del benestar físic i emocional."
+        },
+        "CPSAA-2.2": {
+          "comp": "CPSAA2",
+          "text": "Mostrar criteri per defensar el valor de les activitats o hàbits de l’entorn més proper que promouen la salut física, emocional i mental enfront de les que la poden perjudicar, valorant els efectes que poden tenir a curt i llarg termini."
+        },
+        "CPSAA-3.1": {
+          "comp": "CPSAA3",
+          "text": "Mostrar una actitud empàtica i respectuosa envers les emocions i les experiències dels altres, aplicant estratègies d’escolta activa i de gestió conversacional i utilitzant un llenguatge positiu."
+        },
+        "CPSAA-3.2": {
+          "comp": "CPSAA3",
+          "text": "Aplicar estratègies de treball cooperatiu, acceptant les responsabilitats dels diferents rols i reconeixent la diversitat i el valor de les aportacions de les altres persones."
+        },
+        "CPSAA-4.1": {
+          "comp": "CPSAA4",
+          "text": "Descriure les pròpies fortaleses i els aspectes que estan en procés de millora en diferents situacions del context escolar centrat en el fer no en el ser."
+        },
+        "CPSAA-4.2": {
+          "comp": "CPSAA4",
+          "text": "Enfrontar-se autònomament als reptes d’aprenentatge en les situacions d’aula amb perseverança, esforç i responsabilitat demanant ajuda, si cal, després de cercar diverses solucions."
+        },
+        "CPSAA-4.3": {
+          "comp": "CPSAA4",
+          "text": "Iniciar-se en l’ús d’algunes estratègies del pensament crític qüestionant posicions, idees, decisions, opinions... en moments d’aula amb una actitud oberta, de diàleg i de respecte."
+        },
+        "CPSAA-4.4": {
+          "comp": "CPSAA4",
+          "text": "Identificar, amb suport del o de la docent, les informacions falses8 de les fonts utilitzades en les tasques i els treballs de recerca d’aula i en les relacions personals."
+        },
+        "CPSAA-5.1": {
+          "comp": "CPSAA5",
+          "text": "Explicar, a través de diferents mitjans i amb suport si escau, els objectius d’aprenentatge i el camí a recórrer per assolir-los."
+        },
+        "CPSAA-5.2": {
+          "comp": "CPSAA5",
+          "text": "Planificar accions amb bastides per enfrontar-se als reptes d’aprenentatge proposats fent servir processos de metacognició."
+        },
+        "CPSAA-5.3": {
+          "comp": "CPSAA5",
+          "text": "Seleccionar i aplicar, amb acompanyament, estratègies d’aprenentatge que millorin la comprensió i els aprenentatges a fer en contextos educatius."
+        },
+        "CPSAA-5.4": {
+          "comp": "CPSAA5",
+          "text": "Fer servir, amb suport si escau, instruments i estratègies d’autoavaluació i coavaluació, en processos d’autoregulació de l’aprenentatge"
+        },
+        "MAT-1.1": {
+          "comp": "MAT1",
+          "text": "Interpretar i reformular de forma verbal i gràfica, problemes i situacions de la vida quotidiana, responent a les preguntes plantejades o fent noves preguntes.",
+          "pagina": 4
+        },
+        "MAT-1.2": {
+          "comp": "MAT1",
+          "text": "Elaborar representacions matemàtiques eficaces, amb recursos manipulatius, gràfics i digitals, que portin a la resolució de problemes i de situacions de la vida quotidiana.",
+          "pagina": 4
+        },
+        "MAT-2.1": {
+          "comp": "MAT2",
+          "text": "Seleccionar entre diferents estratègies per resoldre un problema i compartint i justificant l’estratègia seleccionada.",
+          "pagina": 5
+        },
+        "MAT-2.2": {
+          "comp": "MAT2",
+          "text": "Compartir i obtenir possibles solucions d’un problema seleccionant d’entre diverses opcions compartides i justificant l’escollida sense biaix de gènere.",
+          "pagina": 5
+        },
+        "MAT-2.3": {
+          "comp": "MAT2",
+          "text": "Argumentar la correcció matemàtica de les solucions d’un problema i la seva coherència en el context plantejat generant, si escau, noves preguntes i reptes.",
+          "pagina": 5
+        },
+        "MAT-3.1": {
+          "comp": "MAT3",
+          "text": "Analitzar conjectures matemàtiques senzilles investigant patrons, propietats i relacions, així com fent deduccions i comprovant-les.",
+          "pagina": 6
+        },
+        "MAT-3.2": {
+          "comp": "MAT3",
+          "text": "Crear exemples de problemes i situacions justificant que es poden resoldre oferint els propis raonaments i arguments.",
+          "pagina": 6
+        },
+        "MAT-3.3": {
+          "comp": "MAT3",
+          "text": "Incorporar la utilització de la visualització i del raonament geomètric com a forma de raonament per entendre i gestionar la informació referida a l’espai.",
+          "pagina": 6
+        },
+        "MAT-4.1": {
+          "comp": "MAT4",
+          "text": "Descompondre un problema o situació de la vida quotidiana en tasques, abordant-les d’una en una per poder trobar la solució global, entre d’altres, amb dispositius digitals.",
+          "pagina": 7
+        },
+        "MAT-4.2": {
+          "comp": "MAT4",
+          "text": "Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.",
+          "pagina": 7
+        },
+        "MAT-4.3": {
+          "comp": "MAT4",
+          "text": "Trobar els principis que generen els patrons d’un problema, descartant les dades irrellevants tot identificant les parts més importants.",
+          "pagina": 7
+        },
+        "MAT-4.4": {
+          "comp": "MAT4",
+          "text": "Definir instruccions pas a pas per resoldre un problema i d’altres de similars provant i duent a terme possibles solucions amb dispositius digitals.",
+          "pagina": 7
+        },
+        "MAT-5.1": {
+          "comp": "MAT5",
+          "text": "Connectar diferents elements de les matemàtiques valorant-ne la utilitat per relacionar i ampliar coneixements en un context matemàtic.",
+          "pagina": 8
+        },
+        "MAT-5.2": {
+          "comp": "MAT5",
+          "text": "Utilitzar les connexions entre les matemàtiques i altres àrees i també entre les matemàtiques i situacions de contextos no matemàtics en què se’n pugui fer ús, desenvolupant la capacitat crítica, creativa i innovadora.",
+          "pagina": 8
+        },
+        "MAT-6.1": {
+          "comp": "MAT6",
+          "text": "Interpretar i usar llenguatge matemàtic adequat donant-li significat.",
+          "pagina": 9
+        },
+        "MAT-6.2": {
+          "comp": "MAT6",
+          "text": "Representar conceptes, procediments i resultats matemàtics utilitzant diferents eines i formes de representació, inclosa la digital, per visualitzar idees i estructurar processos matemàtics.",
+          "pagina": 9
+        },
+        "MAT-6.3": {
+          "comp": "MAT6",
+          "text": "Explicar idees i processos matemàtics utilitzats en la resolució d’un problema o argumentant la solució obtinguda de forma verbal, amb l’ajuda del gest, la representació gràfica i també la representació digital.",
+          "pagina": 9
+        },
+        "MAT-7.1": {
+          "comp": "MAT7",
+          "text": "Regular les pròpies emocions i desenvolupar l’autoconfiança per abordar nous reptes matemàtics, identificant les pròpies fortaleses i superant les debilitats.",
+          "pagina": 10
+        },
+        "MAT-7.2": {
+          "comp": "MAT7",
+          "text": "Mantenir actituds positives davant de nous reptes matemàtics, com ara la perseverança i la flexibilitat, entenent l’error com una oportunitat d’aprenentatge.",
+          "pagina": 10
+        },
+        "MAT-8.1": {
+          "comp": "MAT8",
+          "text": "Col·laborar i aportar estratègies i raonaments matemàtics en el treball en equip, tant en entorn presencial com virtual, construint coneixement matemàtic de manera conjunta.",
+          "pagina": 11
+        },
+        "MAT-8.2": {
+          "comp": "MAT8",
+          "text": "Equilibrar les necessitats personals amb les del grup, des de l’empatia i el respecte, reconeixent la diversitat i el valor de les aportacions de les altres persones per generar nou aprenentatge matemàtic, tant individual com col·lectiu.",
+          "pagina": 11
+        }
+      },
+      "sabers": {
+        "M3-1": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Comptatge",
+          "text": "Ús d’estratègies variades de comptatge, recompte sistemàtic (ús de taules de doble entrada i diagrames d’arbre) i adaptació del comptatge a la mida dels nombres en situacions de la vida quotidiana.",
+          "pagina": 20
+        },
+        "M3-2": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Aplicació d’estratègies i tècniques d’interpretació i manipulació de l’ordre de magnitud dels nombres.",
+          "pagina": 20
+        },
+        "M3-3": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Realització d’estimacions i aproximacions raonades de quantitats en contextos de resolució de problemes.",
+          "pagina": 20
+        },
+        "M3-4": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Domini de la lectura, interpretació i representació de nombres naturals i decimals (inclosa la recta numèrica) i reflexió sobre les característiques del sistema de numeració decimal.",
+          "pagina": 20
+        },
+        "M3-5": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Ús amb seguretat de la composició i descomposició de nombres naturals i decimals fins a les mil·lèsimes.",
+          "pagina": 20
+        },
+        "M3-6": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Quantitat",
+          "text": "Utilització de fraccions, percentatges i decimals per expressar quantitats en contextos de la vida quotidiana i elecció de la millor representació per a cada situació o problema.",
+          "pagina": 20
+        },
+        "M3-7": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Utilització d’estratègies de càlcul mental amb nombres naturals i decimals.",
+          "pagina": 20
+        },
+        "M3-8": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Aplicació d’estratègies de càlcul mental amb fraccions senzilles com a part d’una col·lecció.",
+          "pagina": 20
+        },
+        "M3-9": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Ús estratègic d’operacions simples o combinades (suma, resta, multiplicació, divisió) per resoldre situacions contextualitzades.",
+          "pagina": 20
+        },
+        "M3-10": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Reconeixement de la potència com a producte de factors iguals. Quadrats i cubs.",
+          "pagina": 20
+        },
+        "M3-11": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Domini de les estratègies de resolució d’operacions aritmètiques, simples o combinades i de les propietats, amb nombres naturals i decimals (fins a les mil·lèsimes), amb flexibilitat i sentit mentalment, de forma escrita o amb calculadora en situacions contextualitzades.",
+          "pagina": 20
+        },
+        "M3-12": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Sentit de les operacions",
+          "text": "Aplicació d’estratègies per fer càlculs aproximats de sumes, restes, multiplicacions i divisions amb nombres naturals, decidint quin tipus de càlcul és el pertinent.",
+          "pagina": 20
+        },
+        "M3-13": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Reflexió sobre les característiques del sistema de numeració de base deu (nombres naturals i decimals fins a les mil·lèsimes) i aplicació de les relacions que es generen en les operacions.",
+          "pagina": 20
+        },
+        "M3-14": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Comparació i ordenació de nombres naturals, fraccions i decimals fins a les mil·lèsimes en contextos de la vida quotidiana.",
+          "pagina": 20
+        },
+        "M3-15": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Identificació i aplicació de les relacions entre les operacions aritmètiques en contextos quotidians.",
+          "pagina": 20
+        },
+        "M3-16": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Coneixement de la relació entre fraccions senzilles, decimals i percentatges.",
+          "pagina": 21
+        },
+        "M3-17": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Ús de les relacions i propietats de les operacions per ajudar a comprendre-les i per agilitzar el càlcul, mental o escrit.",
+          "pagina": 21
+        },
+        "M3-18": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Relacions",
+          "text": "Identificació i ús de les relacions entre nombres naturals basats en la divisibilitat, divisors i múltiples.",
+          "pagina": 21
+        },
+        "M3-19": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Educació financera",
+          "text": "Resolució de problemes relacionats amb el consum responsable (valor/preu, qualitat/preu i el millor preu) i amb els diners (preus, interessos, impostos i rebaixes).",
+          "pagina": 21
+        },
+        "M3-20": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Raonament proporcional",
+          "text": "Identificació de situacions proporcionals i no proporcionals en problemes de la vida quotidiana: identificació com a comparació multiplicativa entre magnituds.",
+          "pagina": 21
+        },
+        "M3-21": {
+          "bloc": "Sentit numèric",
+          "subbloc": "Raonament proporcional",
+          "text": "Resolució de problemes de proporcionalitat, percentatges i escales de la vida quotidiana, a través de la comparació multiplicativa entre magnituds.",
+          "pagina": 21
+        },
+        "M3-22": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Magnitud",
+          "text": "Selecció i ús de les unitats adequades de longitud, massa, capacitat i superfície, volum, magnituds informàtiques bàsiques, temps i graus (angles) en contextos de la vida quotidiana.",
+          "pagina": 21
+        },
+        "M3-23": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Mesura",
+          "text": "Selecció i ús d’instruments (analògics o digitals) i unitats adequades per mesurar longituds, objectes (massa, capacitat, superfície…), angles i temps.",
+          "pagina": 21
+        },
+        "M3-24": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions.",
+          "text": "Ús d’estratègies de comparació i ordenació de mesures de la mateixa magnitud aplicant les equivalències entre unitats (sistema mètric decimal) en problemes de la vida quotidiana.",
+          "pagina": 21
+        },
+        "M3-25": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions.",
+          "text": "Identificació de la relació entre el sistema mètric decimal i el sistema de numeració decimal.",
+          "pagina": 21
+        },
+        "M3-26": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions.",
+          "text": "Estimació per comparació de la mesura d’angles i superfícies.",
+          "pagina": 21
+        },
+        "M3-27": {
+          "bloc": "Sentit de la mesura",
+          "subbloc": "Estimació i relacions.",
+          "text": "Avaluació de resultats de mesuraments i estimacions o càlculs de mesures, raonant si són o no possibles.",
+          "pagina": 21
+        },
+        "M3-28": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues i tres dimensions",
+          "text": "Identificació i classificació de formes geomètriques en objectes de la vida quotidiana en funció dels seus elements i de les relacions que hi ha entre aquests.",
+          "pagina": 21
+        },
+        "M3-29": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues i tres dimensions",
+          "text": "Coneixença de tècniques de construcció de formes geomètriques per composició i descomposició, amb materials manipulables, instruments de dibuix i aplicacions informàtiques.",
+          "pagina": 22
+        },
+        "M3-30": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues i tres dimensions",
+          "text": "Domini del vocabulari geomètric en la descripció verbal dels elements i les propietats de formes geomètriques.",
+          "pagina": 22
+        },
+        "M3-31": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Formes geomètriques de dues i tres dimensions",
+          "text": "Aprofundiment en les propietats de formes geomètriques transformant-les, a partir de materials manipulables (quadrícules, geoplans, policubs...) i també amb eines digitals (programes de geometria dinàmica, realitat augmentada, robòtica educativa...).",
+          "pagina": 22
+        },
+        "M3-32": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Localització i sistemes de representació",
+          "text": "Domini en la localització i desplaçaments en plànols i mapes a partir de punts de referència (inclosos els punts cardinals), direccions i càlcul de distàncies (escales).",
+          "pagina": 22
+        },
+        "M3-33": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Localització i sistemes de representació",
+          "text": "Disseny i interpretació de plànols amb suports físics i virtuals usant un vocabulari adient.",
+          "pagina": 22
+        },
+        "M3-34": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Moviments i transformacions",
+          "text": "Identificació de figures transformades a partir de girs, translacions, simetries i de patrons inicials i també fent una predicció dels resultats en elements de l’entorn que ens envolta.",
+          "pagina": 22
+        },
+        "M3-35": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Moviments i transformacions",
+          "text": "Generació de figures transformades a partir de patrons inicials i fent una predicció del resultat.",
+          "pagina": 22
+        },
+        "M3-36": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Moviments i transformacions",
+          "text": "Identificació de figures semblants, generació a partir de patrons inicials i predicció del resultat en situacions de la realitat propera.",
+          "pagina": 22
+        },
+        "M3-37": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament i modelització i visualització geomètrica",
+          "text": "Aplicació d’estratègies per al càlcul d’àrees i perímetres de figures planes en situacions de la vida quotidiana.",
+          "pagina": 22
+        },
+        "M3-38": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament i modelització i visualització geomètrica",
+          "text": "Posada en pràctica de models geomètrics en la resolució de problemes relacionats amb els altres sentits matemàtics.",
+          "pagina": 22
+        },
+        "M3-39": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament i modelització i visualització geomètrica",
+          "text": "Elaboració de conjectures sobre propietats geomètriques utilitzant instruments de dibuix (compàs i transportador d’angles) i programes de geometria dinàmica.",
+          "pagina": 22
+        },
+        "M3-40": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament i modelització i visualització geomètrica",
+          "text": "Identificació de les idees i les relacions geomètriques en l’art, les ciències i la vida quotidiana.",
+          "pagina": 22
+        },
+        "M3-41": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament i modelització i visualització geomètrica",
+          "text": "Representació de recorreguts dels quals es té una vivència personal.",
+          "pagina": 22
+        },
+        "M3-42": {
+          "bloc": "Sentit espacial",
+          "subbloc": "Raonament i modelització i visualització geomètrica",
+          "text": "Modificació mental d’un cos o d’una figura quan fem prediccions sobre el resultat.",
+          "pagina": 22
+        },
+        "M3-43": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Patrons",
+          "text": "Creació de patrons recurrents a partir de regularitats o d’altres patrons utilitzant nombres, figures o imatges.",
+          "pagina": 22
+        },
+        "M3-44": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Patrons",
+          "text": "Aplicació d’estratègies d’identificació, representació (verbal, taules, gràfics i notacions inventades) i predicció raonada de termes a partir de les regularitats en una col·lecció de nombres, figures o imatges.",
+          "pagina": 23
+        },
+        "M3-45": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Model matemàtic",
+          "text": "Modelització de problemes de la vida quotidiana usant representacions matemàtiques.",
+          "pagina": 23
+        },
+        "M3-46": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Utilització de relacions d’igualtat i desigualtat usant els signes < i > en expressions senzilles relacionades a través d’aquests signes i els signes = i ≠.",
+          "pagina": 23
+        },
+        "M3-47": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Construcció d’igualtats en què observar i determinar dades senzilles desconegudes representades a través d’una lletra o símbol.",
+          "pagina": 23
+        },
+        "M3-48": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Relacions i funcions",
+          "text": "Identificació del canvi com a resultat d’una acció i de l’acció que pot revertir-la així com dels símbols que ho indiquen.",
+          "pagina": 23
+        },
+        "M3-49": {
+          "bloc": "Sentit algebraic",
+          "subbloc": "Pensament computacional",
+          "text": "Aplicació d’estratègies quan s’interpreten, modifiquen o creen algorismes de programació per blocs que incorporen diferenciació entre processos seqüencials i paral·lels, comprensió de les instruccions de bucle i condicionals, comprensió de la gestió de dades amb variables i l’ús d’operadors lògics i d’esdeveniments.",
+          "pagina": 23
+        },
+        "M3-50": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Inferència: recollir dades per resoldre preguntes",
+          "text": "Reconeixement i formulació de preguntes en situacions properes que es resolen recollint dades.",
+          "pagina": 23
+        },
+        "M3-51": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Inferència: recollir dades per resoldre preguntes",
+          "text": "Organització i estratègies per a la recollida de dades.",
+          "pagina": 23
+        },
+        "M3-52": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Inferència: recollir dades per resoldre preguntes",
+          "text": "Presa de decisions a partir de les dades, tenint en compte la mesura de la mostra.",
+          "pagina": 23
+        },
+        "M3-53": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Representació gràfica i interpretació de les dades recollides (tenint en compte la classificació de les dades, la durada de la recollida i el context).",
+          "pagina": 23
+        },
+        "M3-54": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Representació de dades amb eines digitals, entre d’altres.",
+          "pagina": 23
+        },
+        "M3-55": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Interpretació de la freqüència absoluta, la moda, la mitjana i la mediana de la situació a analitzar.",
+          "pagina": 23
+        },
+        "M3-56": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Distribució: criteris per organitzar les dades",
+          "text": "Descripció, interpretació i anàlisi crítica de conjunts de dades i gràfics estadístics de la vida quotidiana.",
+          "pagina": 23
+        },
+        "M3-57": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Predictibilitat i incertesa: atzar i probabilitat",
+          "text": "Descripció de successos i discussió del seu grau de probabilitat.",
+          "pagina": 23
+        },
+        "M3-58": {
+          "bloc": "Sentit estocàstic",
+          "subbloc": "Predictibilitat i incertesa: atzar i probabilitat",
+          "text": "Realització de prediccions i discussió si els resultats obtinguts concorden o no amb les prediccions.",
+          "pagina": 23
+        },
+        "M3-59": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions",
+          "text": "Identificació d’estratègies de millora de la perseverança i el sentit de la responsabilitat envers l’aprenentatge de les matemàtiques tant per donar resposta al repte inicial com per continuar fent-se preguntes i seguir aprenent.",
+          "pagina": 24
+        },
+        "M3-60": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions",
+          "text": "Treball de la flexibilitat cognitiva, l’adaptació i el canvi d’estratègia en cas necessari. Valorar l’error com a oportunitat d’aprenentatge.",
+          "pagina": 24
+        },
+        "M3-61": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Creences, actituds i emocions",
+          "text": "Valoració de la contribució de les matemàtiques (numeració, geometria, estadística…) als diferents àmbits del coneixement humà des d’una perspectiva de gènere.",
+          "pagina": 24
+        },
+        "M3-62": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Treball en equip, inclusió, respecte i diversitat",
+          "text": "Aplicació de tècniques cooperatives per al treball en equip en matemàtiques i estratègies per a la gestió de conflictes.",
+          "pagina": 24
+        },
+        "M3-63": {
+          "bloc": "Sentit socioemocional",
+          "subbloc": "Treball en equip, inclusió, respecte i diversitat",
+          "text": "Promoció de conductes empàtiques i inclusives i acceptació de la diversitat, també les referents a la diversitat de gènere, present en l’aula i en la societat.",
+          "pagina": 24
+        }
+      }
+    }
+  ]
+}
