@@ -18,3 +18,18 @@ Prova local: generació amb respostes simulades i descàrrega d'un Word de 11 ta
 - Marc fix dels sis vectors i aplicació contextualitzada; propostes complementàries identificades. Font: infografia del Departament i article 3 del Decret 175/2022.
 - Avisos de revisió destacats a la vista i al Word (16 punts, negreta i vermell fosc).
 - Revisió docent necessària; la pertinència semàntica de les respostes de la IA no es pot garantir automàticament.
+
+## Versió 6.0
+Botó «Fer les activitats en línia» a les dues àrees. Obre una còpia de les activitats ja generades en una pestanya nova. Descarrega la fitxa HTML per compartir-la i obrir-la localment sense connexió ni contrasenya. Correcció automàtica de càlcul (inclòs quocient i residu) i preguntes tancades amb resposta inequívoca; la resta queda pendent de revisió docent. Descarrega respostes en TXT. Les respostes no s'envien a cap servidor. No és una plataforma d'exàmens ni de seguiment remot. Es manté el generador de SA de 45 minuts. S'ha recuperat el CSS de la portada que faltava al ZIP anterior.
+
+## Versió 6.1 — Classroom
+En obrir la pràctica, el docent pot introduir un enllaç de tasca de classroom.google.com. El botó Lliurar a Classroom comprova les respostes, descarrega el TXT i obre la tasca (o Classroom si no hi ha enllaç). L’alumne adjunta el fitxer i confirma Entrega manualment. No usa OAuth ni l’API de Classroom. No es transmeten dades a cap servidor des de la fitxa.
+
+## Versió 6.2
+Nou menú llengua-menu.html, generador dossier-sa.html i dossier-sa.js. Importa DOCX (JSZip), PDF textual (PDF.js), MD i TXT. Lectura local; el text revisat s’envia al Worker només en generar. Les biblioteques de lectura es carreguen de jsDelivr; si no estan disponibles, enganxeu el text. No OCR. La nova modalitat no modifica el Worker ni la generació de SA existent.
+
+## Versió 6.3
+Pràctica en línia de lectures i activitats: botons als passos 1, 2 i 3. Corregir marca camps incorrectes en vermell i correctes en verd. Les respostes breus es corregeixen només quan Gemini retorna una clau estructurada vàlida; les obertes queden per al docent. No es revelen solucions durant els reintents. No cal modificar Cloudflare. La modalitat de lectura no demana Classroom.
+
+## Versió 6.4 — Enllaços compartibles
+La pràctica interactiva obre `practica.html` amb la fitxa comprimida al fragment de la URL. Copia l'enllaç amb el botó de la pàgina i enganxa'l a Classroom. Funciona sense contrasenya ni servidor addicional; no inclou respostes personals. Les claus de correcció són accessibles en l'enllaç: només per a pràctica, no exàmens. Els enllaços molt llargs poden superar els límits de Classroom; divideix la fitxa en blocs. Els resultats es calculen localment i es poden descarregar, però no s'envien automàticament al docent. Cal un navegador modern amb suport de descompressió gzip.
