@@ -45,3 +45,6 @@ Menú de Matemàtiques: `matematiques.html` dona accés a `matematiques-calcul.h
 
 ## Versió 6.8
 Temporització de sessions en matemàtiques i llengua: previsualització editable, mesos opcionals i Word amb la plantilla original `plantilla-temporitzacio.docx`. Matemàtiques: resum extractiu de cada sessió de la SA. Llengua: distribució determinista de les fases i identificadors d’activitats segons els minuts; la mateixa distribució consta a la SA. No requereix cap petició a Gemini. Els ajustos al resum no modifiquen la SA.
+
+## Versió 6.9
+Correcció del recompte d’activitats de llengua: conserva activitats vàlides per categoria, descarta sobrants i duplicats exactes, completa les mancants amb fins a tres peticions addicionals (blocs de cinc). Si no es completa, mostra el dossier parcial i les quantitats pendents; si no hi ha cap activitat vàlida, conserva el dossier anterior. No modifica Cloudflare.
