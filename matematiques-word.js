@@ -6,3 +6,20 @@ function packZip(entries){const parts=[],central=[];let offset=0,cs=0;for(const 
 function fillWord(xml,rows){const ns='http://schemas.openxmlformats.org/wordprocessingml/2006/main',doc=new DOMParser().parseFromString(xml,'application/xml'),body=doc.getElementsByTagNameNS(ns,'body')[0],kids=(e,n)=>Array.from(e.children).filter(x=>x.namespaceURI===ns&&x.localName===n),tables=kids(body,'tbl');if(tables.length!==11)throw Error('La plantilla no té les onze taules esperades.');const make=n=>doc.createElementNS(ns,'w:'+n);function cell(tc,value){const old=kids(tc,'p')[0],pr=old&&kids(old,'pPr')[0];for(const x of Array.from(tc.children))if(x.localName!=='tcPr')x.remove();for(const line of String(value).split('\n')){const p=make('p');if(pr)p.append(pr.cloneNode(true));const r=make('r'),t=make('t');if(saReviewPattern.test(line)){const rp=make('rPr');rp.append(make('b'));for(const [name,val] of [['color','9C2418'],['sz','32'],['szCs','32']]){const e=make(name);e.setAttributeNS(ns,'w:val',val);rp.append(e);}r.append(rp);}t.setAttributeNS('http://www.w3.org/XML/1998/namespace','xml:space','preserve');t.textContent=line;r.append(t);p.append(r);tc.append(p);}}
  function setRow(r,vals){const cells=kids(r,'tc');if(cells.length!==vals.length)throw Error('Columnes incorrectes a la plantilla.');cells.forEach((c,i)=>cell(c,vals[i]));for(const h of Array.from(r.getElementsByTagNameNS(ns,'trHeight')))h.remove();}
  tables.forEach((t,i)=>{const rs=kids(t,'tr');if(i===0){rs.forEach((r,j)=>cell(kids(r,'tc')[1],rows[i][j][1]));return;}if([1,6,8,9].includes(i)){setRow(rs[0],rows[i][0]);return;}const header=i===7?2:1,base=rs[header].cloneNode(true);for(const r of rs.slice(header))r.remove();for(const vals of rows[i]){const r=base.cloneNode(true);setRow(r,vals);t.append(r);}});return new XMLSerializer().serializeToString(doc);}
+
+async function readMathTemplate(buf){
+ const a=new Uint8Array(buf),v=new DataView(buf);let end=-1;
+ for(let i=a.length-22;i>=Math.max(0,a.length-65557);i--)if(v.getUint32(i,true)===0x06054b50&&i+22+v.getUint16(i+20,true)===a.length){end=i;break;}
+ if(end<0)throw Error('La plantilla no és un Word DOCX vàlid.');
+ let pos=v.getUint32(end+16,true);const count=v.getUint16(end+10,true),entries=[];
+ for(let i=0;i<count;i++){
+  if(v.getUint32(pos,true)!==0x02014b50)throw Error('Directori ZIP incorrecte.');
+  const method=v.getUint16(pos+10,true),size=v.getUint32(pos+20,true),originalSize=v.getUint32(pos+24,true),crc=v.getUint32(pos+16,true),nl=v.getUint16(pos+28,true),xl=v.getUint16(pos+30,true),cl=v.getUint16(pos+32,true),local=v.getUint32(pos+42,true),name=saDec.decode(a.slice(pos+46,pos+46+nl));
+  if(v.getUint32(local,true)!==0x04034b50)throw Error('Entrada ZIP incorrecta.');
+  const start=local+30+v.getUint16(local+26,true)+v.getUint16(local+28,true);let data=a.slice(start,start+size);
+  if(method===8)data=new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());else if(method!==0)throw Error('Compressió no compatible amb la plantilla.');
+  if(data.length!==originalSize||crc32(data)!==crc)throw Error('Plantilla malmesa: '+name);
+  entries.push({name,data});pos+=46+nl+xl+cl;
+ }
+ if(!entries.some(x=>x.name==='word/document.xml'))throw Error('Falta el document principal de Word.');return entries;
+}

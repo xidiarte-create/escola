@@ -48,3 +48,17 @@ Temporització de sessions en matemàtiques i llengua: previsualització editabl
 
 ## Versió 6.9
 Correcció del recompte d’activitats de llengua: conserva activitats vàlides per categoria, descarta sobrants i duplicats exactes, completa les mancants amb fins a tres peticions addicionals (blocs de cinc). Si no es completa, mostra el dossier parcial i les quantitats pendents; si no hi ha cap activitat vàlida, conserva el dossier anterior. No modifica Cloudflare.
+
+## Versió 6.10
+Llengua: 12 sessions fixes de 45 minuts (540 minuts). Una seqüència comuna distribueix totes les preguntes i activitats, inclosa ampliació, entre la lectura inicial, el desenvolupament, la síntesi i l’aplicació. La SA (previsualització i Word) conté una fila per sessió, i la temporització reutilitza les mateixes descripcions. Les sessions sense nous exercicis es dediquen a consolidació. Matemàtiques: 12 sessions per defecte, configurables com abans. No cal modificar Cloudflare.
+
+## 6.11
+Matemàtiques: exportació DOCX de la plantilla original compatible amb ZIP comprimit i no comprimit, descàrrega sense nova consulta a Gemini, capçaleres originals al visor i missatges específics d’error. La vista del navegador és orientativa; el Word conserva el format de la plantilla.
+
+Matemàtiques: els blocs d’activitats incomplets ja no descarten el dossier. Es filtren exercicis invàlids i duplicats, es demanen només les mancants (fins a tres reintents per bloc i sis addicionals totals per execució). Si s’interromp la generació, es conserva el dossier parcial i es pot completar amb el mateix nombre seleccionat.
+
+### 6.12
+Pràctica vertical: les sumes, restes i multiplicacions permeten introduir unitats primer i afegir xifres cap a l’esquerra. El quocient i residu de les divisions mantenen els camps habituals. Es pot enganxar un resultat complet en ordre normal.
+
+### 6.13
+Matemàtiques: les justificacions dels vectors es demanen per identificador V1–V6. Si manca una justificació o és insuficient, es conserva la SA i s’incorpora una proposta complementària marcada [REVISIÓ DOCENT], sense atribuir-la a sessions existents ni fer peticions addicionals. Una resposta antiga amb sis posicions també és compatible; les llistes de longitud incorrecta no es reassignen per evitar desplaçar els vectors.
