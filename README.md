@@ -62,3 +62,9 @@ Pràctica vertical: les sumes, restes i multiplicacions permeten introduir unita
 
 ### 6.13
 Matemàtiques: les justificacions dels vectors es demanen per identificador V1–V6. Si manca una justificació o és insuficient, es conserva la SA i s’incorpora una proposta complementària marcada [REVISIÓ DOCENT], sense atribuir-la a sessions existents ni fer peticions addicionals. Una resposta antiga amb sis posicions també és compatible; les llistes de longitud incorrecta no es reassignen per evitar desplaçar els vectors.
+
+## 6.14
+Multiplicacions en línia: un camp per cada producte parcial (unitats primer), zeros de posició alineats automàticament i camp de suma final. La correcció verifica tots els productes parcials i el resultat; cada multiplicació compta com un exercici.
+
+## 6.15
+Matemàtiques: dossier abans de la SA, distribució de les activitats A1…An en sessions, invalidació de la SA en regenerar el dossier, selector final d’impressió.

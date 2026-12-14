@@ -4,7 +4,7 @@ const AulaTemporitzacio=(()=>{
  const clean=x=>String(x??'').replace(/\s+/g,' ').trim();
  // Extractive summary: no new activities or invented references.
  function brief(s){s=clean(s);const sentences=s.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g);if(!sentences||s.length<=330)return s;return sentences.slice(0,2).join(' ').trim();}
- function math(p){return p.sessions.map(s=>({numero:s.numero,text:brief(s.descripcio),refs:[]}));}
+ function math(p){return p.sessions.map(s=>{const refs=Array.isArray(s.referencies)?s.referencies:[];const text=Array.isArray(s.referencies)?brief(s.descripcio.split('\nActivitats del dossier: ')[0])+'\nActivitats del dossier: '+(refs.join('; ')||'Sense exercicis nous assignats.'):brief(s.descripcio);return {numero:s.numero,text,refs};});}
  // One canonical 12-session sequence: shared by the SA and the Word planning.
  function language(p,ctx){
   if(Array.isArray(p.sessions)&&p.sessions.length===12)return p.sessions;
