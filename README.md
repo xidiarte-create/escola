@@ -42,3 +42,6 @@ L’entrada llengua.html i l’entrada antiga llengua-menu.html mostren totes du
 
 ## Versió 6.7
 Menú de Matemàtiques: `matematiques.html` dona accés a `matematiques-calcul.html` i `matematiques-sa.html`. El nou catàleg `curriculum-matematiques.json` conté 171 sabers, 60 criteris i 8 competències matemàtiques del PDF aportat (Decret 175/2022), més els referents transversals de la base anterior. Les vinculacions són propostes pedagògiques revisables, no equivalències oficials. Sessions de 45 minuts, exportació DOCX amb plantilla existent, dossiers d’activitats (1–60), solucionari, teoria per saber i pràctica compartible. Cap canvi al Worker ni Classroom. Les peticions extenses poden superar el límit de 15.000 caràcters: divideix la selecció si cal.
+
+## Versió 6.8
+Temporització de sessions en matemàtiques i llengua: previsualització editable, mesos opcionals i Word amb la plantilla original `plantilla-temporitzacio.docx`. Matemàtiques: resum extractiu de cada sessió de la SA. Llengua: distribució determinista de les fases i identificadors d’activitats segons els minuts; la mateixa distribució consta a la SA. No requereix cap petició a Gemini. Els ajustos al resum no modifiquen la SA.
