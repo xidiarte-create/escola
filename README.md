@@ -78,3 +78,6 @@ Tercera opció del menú de llengua: `llengua-sabers.html`. Catàleg `curriculum
 ## 6.18
 - Matemàtiques: tercera opció per importar una SA (DOCX, PDF amb text, MD o TXT), amb la mateixa estructura que llengua catalana i instruccions específiques de matemàtiques.
 - Els dossiers importats de les dues àrees utilitzen enllaços de pràctica compartibles; les respostes objectives amb clau vàlida es poden autocorregir.
+
+## Versió 6.19
+Temporització editable i descarregable en Word als dos generadors que importen una SA. Detecta el nombre de sessions quan consta explícitament (12 per defecte, revisable), relaciona A1–An amb les sessions i reutilitza la plantilla original. La generació fa una petició a Gemini i, si la resposta no supera la validació, un reintent.
