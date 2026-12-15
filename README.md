@@ -68,3 +68,6 @@ Multiplicacions en línia: un camp per cada producte parcial (unitats primer), z
 
 ## 6.15
 Matemàtiques: dossier abans de la SA, distribució de les activitats A1…An en sessions, invalidació de la SA en regenerar el dossier, selector final d’impressió.
+
+## Versió 6.16
+Generació matemàtica per blocs de fins a cinc, amb numeració global, codis curts de sabers per petició (traduïts als identificadors curriculars originals), validació individual, suport de variants JSON i diagnòstic de rebuig. Redueix a dos i després a un exercici si no hi ha progrés. Conserva cada bloc vàlid i permet continuar. No inventa solucions ni vinculacions absents; si la quota o el servei fallen, informa del motiu.

@@ -44,45 +44,69 @@ function show(view){currentView=view;const source=plan||dossier;const out=$('out
 $('word').onclick=async()=>{if(busy||!plan)return;busy=true;sync();try{$('status').textContent='Emplenant la plantilla original de SA…';const r=await fetch('plantilla-sa.docx?v=6.11',{cache:'no-store'});if(!r.ok)throw Error('Falta la plantilla Word al repositori.');const entries=await readMathTemplate(await r.arrayBuffer()),x=entries.find(e=>e.name==='word/document.xml');x.data=saEnc.encode(fillWord(saDec.decode(x.data),rows()));const url=URL.createObjectURL(packZip(entries)),a=E('a');a.href=url;a.download='SA-Matematiques-'+plan.course+'-'+plan.titol.replace(/[^\p{L}\p{N}]+/gu,'-').slice(0,65)+'.docx';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);$('status').textContent='SA en Word preparada amb la plantilla original de l’escola.';}catch(e){$('status').textContent='Error en descarregar la plantilla Word: '+e.message;}finally{busy=false;sync();}};
 const dossierContext=()=>JSON.stringify({curs:dossier.course,titol:dossier.titol,indicacions:$('extra').value,sessions:Number($('sessions').value),sabers:Object.fromEntries(dossier.sids.map(k=>[k,d.sabers[k].text]))});
 let pendingTarget=0;
-function activityKey(a){return clean(a.enunciat).normalize('NFC').toLocaleLowerCase('ca').replace(/\s+/g,' ');}
-function acceptMathActivities(response,result,limit){
- const seen=new Set(result.map(activityKey));let added=0;
- for(const a of (Array.isArray(response?.activitats)?response.activitats:[])){
-  if(added>=limit)break;
-  if(!a||typeof a!=='object')continue;
-  const sids=ids(a.sabers,dossier.sids),key=activityKey(a);
-  if(!sids.length||!['titol','enunciat','solucio'].every(k=>clean(a[k]))||seen.has(key))continue;
-  const options=Array.isArray(a.opcions)&&a.opcions.every(x=>clean(x))?a.opcions.map(clean):[];
-  const validChoice=options.length>1&&Number.isInteger(a.correcta)&&a.correcta>=0&&a.correcta<options.length;
-  result.push({...a,sabers:sids,opcions:validChoice?options:[],correcta:validChoice?a.correcta:null,linies:Math.max(1,Math.min(12,Math.round(Number(a.linies)||4)))});seen.add(key);added++;
+function activityKey(a){return clean(a.enunciat).normalize('NFC').toLocaleLowerCase('ca').replace(/\s+/g,' ').trim();}
+// Accept common JSON variants without guessing the mathematical solution or curriculum.
+function unwrapActivities(raw){
+ for(let i=0;i<4;i++){
+  if(Array.isArray(raw))return raw;
+  if(typeof raw==='string'){try{raw=JSON.parse(raw.trim().replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,''));continue;}catch{return null;}}
+  if(!raw||typeof raw!=='object')return null;
+  const next=raw.activitats??raw.activities??raw.exercicis??raw.resultat??raw.data;
+  if(next===undefined)return null;raw=next;
+ }return null;
+}
+function mathText(v){return typeof v==='number'&&Number.isFinite(v)?String(v):clean(v);}
+function solutionText(v){return Array.isArray(v)&&v.length&&v.every(x=>mathText(x))?v.map(mathText).join('\n'):mathText(v);}
+function acceptMathActivities(response,result,limit,group){
+ const seen=new Set(result.map(activityKey)),report={added:0,duplicate:0,fields:0,sabers:0,format:0};
+ const list=unwrapActivities(response);if(!list){report.format++;return report;}
+ const aliases=new Map(group.flatMap((k,i)=>[[k.toUpperCase(),k],['S'+(i+1),k],[String(i+1),k],[d.sabers[k].text.trim().toUpperCase(),k]]));
+ for(const a of list){
+  if(report.added>=limit)break;
+  if(!a||typeof a!=='object'){report.fields++;continue;}
+  const enunciat=mathText(a.enunciat??a.pregunta??a.descripcio),solucio=solutionText(a.solucio??a.resposta??a.solució),titol=mathText(a.titol??a.títol)||'Activitat '+(result.length+1);
+  if(!enunciat||!solucio){report.fields++;continue;}
+  const raw=a.sabers??a.saber??a.saber_ids;const codes=Array.isArray(raw)?raw:typeof raw==='string'?raw.split(/[,;]+/):raw==null?[]:[raw];
+  const sids=[...new Set(codes.map(k=>aliases.get(String(k?.id??k).trim().toUpperCase())).filter(Boolean))];
+  if(!sids.length){report.sabers++;continue;}
+  const key=activityKey({enunciat});if(seen.has(key)){report.duplicate++;continue;}
+  const options=Array.isArray(a.opcions)?a.opcions.map(mathText):[];
+  const correct=typeof a.correcta==='string'&&/^\d+$/.test(a.correcta)?Number(a.correcta):a.correcta;
+  const validChoice=options.length>1&&options.every(Boolean)&&Number.isInteger(correct)&&correct>=0&&correct<options.length;
+  result.push({...a,titol,enunciat,solucio,sabers:sids,opcions:validChoice?options:[],correcta:validChoice?correct:null,linies:Math.max(1,Math.min(12,Math.round(Number(a.linies)||4)))});seen.add(key);report.added++;
  }
- return added;
+ return report;
+}
+function activityReport(r){return [r.format?'format JSON no reconegut':'',r.fields?r.fields+' sense enunciat o solució':'',r.sabers?r.sabers+' sense codi de saber vàlid':'',r.duplicate?r.duplicate+' repetides':''].filter(Boolean).join(', ')||'Gemini ha retornat menys activitats de les demanades';}
+function activityGroup(result,limit,n){
+ const all=dossier.sids,missing=all.filter(k=>!result.some(a=>a.sabers.includes(k)));
+ // Prioritize uncovered curriculum, and rotate the remaining choices between requests.
+ const rotated=all.slice(result.length%all.length).concat(all.slice(0,result.length%all.length));
+ return [...new Set([...missing,...rotated])].slice(0,Math.min(all.length,12,Math.max(5,Math.ceil(missing.length*limit/Math.max(1,n-result.length)))));
 }
 $('activities').onclick=run(async()=>{
  const n=Number($('amount').value);if(!Number.isInteger(n)||n<1||n>60)throw Error('Tria entre 1 i 60 activitats.');
  if(!selected().length)throw Error('Selecciona els sabers.');
  const previous=dossier;dossier={course:$('course').value,titol:clean($('context').value)||'Repte matemàtic',sids:selected()};
  const result=items&&pendingTarget===n&&items.length<n?[...items]:[];
- let extraCalls=0,stopped='';
- while(result.length<n){
-  const goal=Math.min(n,result.length+5);let retries=0;
-  while(result.length<goal){
-   const count=goal-result.length;
-   $('status').textContent=`Generant activitats: ${result.length}/${n}. Demanant ${count} ${retries?'de mancants':'de noves'}…`;
-   try{
-    const r=await ask(`Elabora ${count} activitats concretes, variades, graduals i autosuficients a partir de la selecció curricular següent. Inclou dades numèriques, representacions en text o taules quan calgui, problemes contextualitzats, raonament i manipulació. No facis referència a imatges inexistents. Retorna exactament ${count} activitats noves. No repeteixis aquests títols: ${result.map(a=>a.titol).join('; ').slice(0,900)}. Sabers encara no coberts: ${dossier.sids.filter(k=>!result.some(a=>a.sabers.includes(k))).join(', ')}. JSON {"activitats":[{"titol":"...","enunciat":"...","solucio":"...","sabers":["id"],"linies":4,"opcions":[],"correcta":null,"autocorreccio":{"tipus":"exacta","respostes":[["12","12,0"]]}}]}. Opcions només per resposta múltiple inequívoca, correcta: índex de la resposta correcta començant per 0. Autocorreccio només per resposta única breu, respostes variants vàlides; per obertes null. Context curricular: ${dossierContext()}`);
-    acceptMathActivities(r,result,count);
-   }catch(e){stopped=e.message;break;}
-   if(result.length>=goal)break;
-   if(retries>=3||extraCalls>=6){stopped='Gemini no ha completat el bloc després dels reintents.';break;}
-   retries++;extraCalls++;
-  }
-  if(stopped)break;
+ let stopped='',noProgress=0,attempt=0;const maxCalls=Math.ceil((n-result.length)/5)*3+6;
+ while(result.length<n&&attempt<maxCalls){
+  const count=Math.min(noProgress>=2?1:noProgress===1?2:5,n-result.length),group=activityGroup(result,count,n),start=result.length+1;
+  attempt++;
+  $('status').textContent=`Generant activitats: ${result.length}/${n}. Bloc ${start}–${start+count-1} (${count} activitats)…`;
+  try{
+   const context=JSON.stringify({curs:dossier.course,repte:dossier.titol,indicacions:$('extra').value,sabers:group.map((k,i)=>({id:'S'+(i+1),text:d.sabers[k].text}))});
+   const prior=JSON.stringify(result.map((a,i)=>[i+1,a.titol.slice(0,55),a.enunciat.slice(0,65)]));
+   const r=await ask(`Genera ${count} activitats NOVES de matemàtiques en català per a primària, números ${start} a ${start+count-1} de ${n}. Petició ${attempt}; cada activitat ha de ser diferent de les anteriors. Retorna només JSON vàlid: {"activitats":[{"titol":"...","enunciat":"...","solucio":"...","sabers":["S1"],"linies":4}]}. Cada enunciat ha de ser complet, amb totes les dades necessàries; solució escrita i correcta. Usa exclusivament els codis S1, S2, etc. del context; posa com a mínim un codi per activitat. Prioritza els primers sabers de la llista sense cobrir. Varia problemes, càlcul, raonament i representacions textuals segons el saber. No remetis a imatges inexistents. Opcional per resposta múltiple: opcions i correcta (índex des de 0); per resposta única breu: autocorreccio={"tipus":"exacta","respostes":[["12","12,0"]]}. Context: ${context}. Activitats anteriors (no repetir): ${prior.slice(-4500)}.`);
+   const report=acceptMathActivities(r,result,count,group);
+   if(report.added){noProgress=0;stopped='';temp.clear();plan=theory=null;items=[...result];pendingTarget=n;show('activities');$('status').textContent=`Dossier: ${result.length}/${n} activitats conservades.`;}
+   else{noProgress++;stopped=activityReport(report);if(noProgress>=4)break;}
+  }catch(e){stopped=e.message;break;}
  }
  if(!result.length){dossier=previous;throw Error((stopped||'Gemini no ha retornat cap activitat vàlida.')+' No s’ha modificat el dossier anterior.');}
  temp.clear();plan=theory=null;items=result;pendingTarget=n;show('activities');
  const missing=dossier.sids.filter(k=>!items.some(a=>a.sabers.includes(k)));
- $('status').textContent=(result.length===n?`Dossier generat: ${n}/${n} activitats.`:`Dossier parcial conservat: ${result.length}/${n}. Falten ${n-result.length}. ${stopped} Prem «Completar dossier» per continuar.`)+(missing.length?' [REVISIÓ DOCENT] Sabers sense activitat explícita: '+missing.join(', '):'');
+ $('status').textContent=(result.length===n?`Dossier generat: ${n}/${n} activitats.`:`Dossier parcial conservat: ${result.length}/${n}. Falten ${n-result.length}. Motiu: ${stopped||'límit de peticions d’aquesta execució'}. Prem «Completar dossier» per continuar.`)+(missing.length?' [REVISIÓ DOCENT] Sabers sense activitat explícita: '+missing.join(', '):'');
 });
 $('theory').onclick=run(async()=>{let result=[];for(let i=0;i<plan.sids.length;i+=5){const group=plan.sids.slice(i,i+5);$('status').textContent='Generant teoria '+(i+1)+' de '+plan.sids.length+'…';const r=await ask(`Dossier teòric independent per a ${plan.course}, en català, sobre aquests sabers, adaptat a l’edat i al repte ${plan.titol}. Activitats del dossier relacionades: ${JSON.stringify(items.filter(a=>a.sabers.some(k=>group.includes(k))).map(a=>({titol:a.titol.slice(0,100),enunciat:a.enunciat.slice(0,80)}))).slice(0,4000)}. Explica cada saber amb exemple matemàtic resolt pas a pas i recordatori, representacions textuals si són útils. JSON {"temes":[{"saber":"id","titol":"...","explicacio":"...","exemple":"...","recorda":"..."}]}. Un tema per saber: ${JSON.stringify(Object.fromEntries(group.map(k=>[k,d.sabers[k].text])))}`);if(!Array.isArray(r?.temes)||group.some(k=>!r.temes.some(t=>t.saber===k&&['titol','explicacio','exemple','recorda'].every(f=>clean(t[f])))))throw Error('Dossier teòric incomplet.');result.push(...group.map(k=>r.temes.find(t=>t.saber===k)));}theory=result;show('theory');$('status').textContent='Dossier teòric generat.';});
 $('online').onclick=()=>{if(!items)return;const data={title:(plan||dossier).titol,course:dossier.course,area:'Matemàtiques',items:items.map((a,i)=>({title:'A'+(i+1)+'. '+a.titol,text:a.enunciat,group:'Activitats de la SA',...(a.opcions.length>1&&Number.isInteger(a.correcta)&&a.correcta>=0&&a.correcta<a.opcions.length?{kind:'choice',options:a.opcions,correct:a.correcta}:AulaPractica.exact(a,1)||{kind:'open'})}))};AulaPractica.open(data);};
