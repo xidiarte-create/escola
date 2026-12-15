@@ -74,3 +74,7 @@ Generació matemàtica per blocs de fins a cinc, amb numeració global, codis cu
 
 ## 6.17 — Llengua catalana per sabers
 Tercera opció del menú de llengua: `llengua-sabers.html`. Catàleg `curriculum-llengua-sabers.json` extret de Aranes-Castella-Catala.pdf (primària, 25 pàgines, Decret 175/2022), 129 sabers i 69 criteris de l’àrea, 10 competències. Els criteris transversals es mantenen del catàleg anterior. Sessions fixes: 12 × 45 min. Dossier abans de SA, teoria, pràctica i impressió. No cal canviar el Worker.
+
+## 6.18
+- Matemàtiques: tercera opció per importar una SA (DOCX, PDF amb text, MD o TXT), amb la mateixa estructura que llengua catalana i instruccions específiques de matemàtiques.
+- Els dossiers importats de les dues àrees utilitzen enllaços de pràctica compartibles; les respostes objectives amb clau vàlida es poden autocorregir.
