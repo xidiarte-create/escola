@@ -71,3 +71,6 @@ Matemàtiques: dossier abans de la SA, distribució de les activitats A1…An en
 
 ## Versió 6.16
 Generació matemàtica per blocs de fins a cinc, amb numeració global, codis curts de sabers per petició (traduïts als identificadors curriculars originals), validació individual, suport de variants JSON i diagnòstic de rebuig. Redueix a dos i després a un exercici si no hi ha progrés. Conserva cada bloc vàlid i permet continuar. No inventa solucions ni vinculacions absents; si la quota o el servei fallen, informa del motiu.
+
+## 6.17 — Llengua catalana per sabers
+Tercera opció del menú de llengua: `llengua-sabers.html`. Catàleg `curriculum-llengua-sabers.json` extret de Aranes-Castella-Catala.pdf (primària, 25 pàgines, Decret 175/2022), 129 sabers i 69 criteris de l’àrea, 10 competències. Els criteris transversals es mantenen del catàleg anterior. Sessions fixes: 12 × 45 min. Dossier abans de SA, teoria, pràctica i impressió. No cal canviar el Worker.
