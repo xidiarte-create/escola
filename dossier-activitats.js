@@ -32,7 +32,7 @@ const ns='http://schemas.openxmlformats.org/wordprocessingml/2006/main';
 const defaultStyle=()=>({font:'Arial',size:11,bold:false,align:'left',spacing:6,margin:720,pageWidth:11906,pageHeight:16838});
 let sourceStyle=defaultStyle();
 const status=t=>$('status').textContent=t;
-const temp=AulaTemporitzacio.mount({button:'temp-generate',host:'temp-preview',get:()=>plan&&({title:plan.titol,rows:AulaTemporitzacio.math(plan)}),error:status});
+const temp=AulaTemporitzacio.mount({button:'temp-generate',host:'temp-preview',get:()=>plan&&({title:plan.titol,rows:AulaTemporitzacio.math(plan),original:true}),error:status});
 function sync(){
  const locked=busy||importing;
  for(const id of ['file','source','course','token','analyze','amount','extra'])$(id).disabled=locked;
