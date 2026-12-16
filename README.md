@@ -92,3 +92,7 @@ Temporització editable i descarregable en Word als dos generadors que importen 
 - Només canvia la presentació de la temporització (vista prèvia, Word i vista de sessions de llengua per sabers). Les referències A19, A20, P1, etc. es transformen en noms i numeració originals, quan es coneixen (p. ex., «Activitat 9»); per a materials generats es mostren «Activitat N» o «Pregunta N».
 - Les referències internes de la SA, els codis de sabers (M2-44, L…, S…), els criteris, els catàlegs i les plantilles originals es mantenen. No cal modificar Cloudflare.
 - Validació local: nou casos de format (inclòs l'exemple A19/A20 amb numeració original, preguntes, referència de mida de paper i codis curriculars), comprovació de sintaxi i verificació de la integritat dels catàlegs i plantilles. No es requereixen noves peticions a l'API.
+
+## Versió 6.22 — Logotip als dossiers complementaris
+- En el quart itinerari de matemàtiques i llengua, els DOCX de noves activitats i solucionaris incorporen el fitxer original `logo.png` a l'inici de la primera pàgina, amb proporcions conservades. El logotip queda incrustat al Word; no necessita connexió per veure's un cop descarregat. Si falta el PNG, es mostra un error i es conserven les activitats.
+- Verificat amb quatre documents de prova (dossier i solucionari de cada àrea), integritat del ZIP intern, relació OOXML de la imatge, obertura DOCX i renderització amb LibreOffice. No afecta els sabers, la SA, la temporització ni el Worker.
